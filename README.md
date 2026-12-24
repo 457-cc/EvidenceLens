@@ -16,6 +16,7 @@
 
 ## 立即查看 / 下载
 
+- [项目网站（GitHub Pages）](https://457-cc.github.io/EvidenceLens/) · [一段式项目介绍](docs/INTRO.md)
 - [项目介绍与版本说明（PDF，含功能、版本更迭、Token 说明）](release/EvidenceLens-项目介绍与版本说明.pdf)
 - [演示 PPT（10 页，可编辑）](release/EvidenceLens-v0.9-demo.pptx)
 - [最新安装包 EvidenceLens-v0.10.0.zip](release/EvidenceLens-v0.10.0.zip)
