@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-22T15:37:30.841Z",
+  "reviews": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "explanation": "两条原文均明确陈述：相关信息位于输入上下文开头或末尾时表现往往最高，与主张一致。",
+      "supporting_quote": "performance is often highest when relevant information occurs at the beginning or end of the input context",
+      "quote_verified": true,
+      "confidence": "high",
+      "rule_status": "likely_supported"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "partial",
+      "explanation": "证据支持“相关信息位于中部时性能下降”，但引用未明确限定为多文档问答任务，任务范围缺失。",
+      "supporting_quote": "its performance still degrades when relevant information occurs in the middle of the input context.",
+      "quote_verified": true,
+      "confidence": "medium",
+      "rule_status": "likely_supported"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "contradicts",
+      "explanation": "原文称扩展上下文模型在使用输入上下文方面不必然优于非扩展版本，方向与主张相反。",
+      "supporting_quote": "extended-context models are not necessarily better than their non-extended counterparts at using their input context.",
+      "quote_verified": true,
+      "confidence": "high",
+      "rule_status": "possibly_conflicting"
+    }
+  ],
+  "usage": {
+    "inputTokens": 1115,
+    "outputTokens": 542,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 0,
+    "totalTokens": 1657
+  },
+  "finish_reason": "stop",
+  "reviewed_claims": 3,
+  "skipped_no_evidence": 3,
+  "provider": "deepseek-account",
+  "model": "deepseek-flash"
+}

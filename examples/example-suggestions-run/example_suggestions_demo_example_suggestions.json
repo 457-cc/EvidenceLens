@@ -1,0 +1,112 @@
+{
+  "schema_version": "0.4",
+  "generated_at": "2026-12-22T15:51:25.505Z",
+  "draft": "C:\\Users\\Lenovo\\Documents\\deepseek-harness\\default-workspace\\evidence-lens\\examples\\drafts\\example_suggestions_demo.md",
+  "claims": [
+    {
+      "claim_id": "S1",
+      "draft_line": 5,
+      "claim_text": "Low-light image enhancement is important for reliable nighttime autonomous driving and video surveillance.",
+      "status": "examples_suggested",
+      "advice": "",
+      "examples": [
+        {
+          "claim_id": "S1",
+          "kind": "example",
+          "needs_example": true,
+          "example_type": "background",
+          "source_index": 3,
+          "source": {
+            "title": "Nighttime Road Image Enhancement Using an Enhanced GAN",
+            "authors": "Ruoyu Yang",
+            "year": "2024",
+            "venue": "International Computer Conference on Wavelet Active Media Technology and Information Processing (ICCWAMTIP)",
+            "doi": "10.1109/iccwamtip64812.2024.10873651",
+            "url": "https://doi.org/10.1109/iccwamtip64812.2024.10873651",
+            "abstract": "Image enhancement in nighttime road scenes is critical for applications such as autonomous driving, traffic monitoring, and road safety analysis, as it ensures reliable visual information under low-light conditions. This paper proposes a novel method for nighttime image enhancement to address the challenges of image degradation and detail loss in such scenarios. A frequency selective enhancement generator is introduced to suppress high-frequency noise and enhance low-frequency image details. A discriminator with coordinate attention is designed to integrate spatial and channel information, dynamically focusing on relevant features and improving discrimination accuracy. A color consistency loss is incorporated to align brightness and color between enhanced and normal lighting images, addressing illumination disparities. Experimental results demonstrate significant improvements over existing methods, achieving superior image quality and clarity across various low-light conditions. The proposed approach enhances the practicality of nighttime image processing in critical applications.",
+            "source": "OpenAlex",
+            "citations": 0,
+            "overlap": 0.7273
+          },
+          "how_it_supports": "摘要直接说明夜间道路图像增强对自动驾驶、交通监控和可靠视觉信息的重要性，可作为应用背景；但非实验验证。",
+          "evidence_excerpt": "Image enhancement in nighttime road scenes is critical for applications such as autonomous driving, traffic monitoring, and road safety analysis, as it ensures reliable visual information under low-light conditions.",
+          "excerpt_verified": true,
+          "suggested_sentence": "例如，Yang（2024）在夜间道路图像增强研究中指出，该类增强对自动驾驶、交通监控与道路安全分析至关重要，因为其能在低光条件下保障可靠的视觉信息。",
+          "strength": "related",
+          "caution": "仅为摘要中的动机陈述，未给出实验或量化可靠性结果；若需实证支撑，需核对全文或另找实验论文。"
+        }
+      ],
+      "queries": [
+        "low-light image enhancement nighttime autonomous driving",
+        "low-light video surveillance image enhancement benchmark"
+      ],
+      "candidates_considered": 5
+    },
+    {
+      "claim_id": "S2",
+      "draft_line": 6,
+      "claim_text": "CLAHE improves local contrast but may also amplify noise in flat regions of low-light images.",
+      "status": "no_example_needed_or_none_suitable",
+      "advice": "候选中无直接支持“CLAHE在平坦区域放大噪声”的实验或对比证据：Su（2018）仅支持一般对比度增强会放大噪声，Mohammed（2025）仅提到CLAHE参数导致伪影。建议弱化表述或另找CLAHE平坦区噪声实验，勿用这些候选充当直接例证。",
+      "examples": [],
+      "queries": [
+        "CLAHE noise amplification low-light image flat regions",
+        "CLAHE local contrast enhancement noise evaluation"
+      ],
+      "candidates_considered": 5
+    }
+  ],
+  "search_log": [
+    {
+      "claim_id": "S1",
+      "query": "low-light image enhancement nighttime autonomous driving",
+      "count": 13
+    },
+    {
+      "claim_id": "S1",
+      "query": "low-light video surveillance image enhancement benchmark",
+      "count": 9
+    },
+    {
+      "claim_id": "S2",
+      "query": "CLAHE noise amplification low-light image flat regions",
+      "count": 12
+    },
+    {
+      "claim_id": "S2",
+      "query": "CLAHE local contrast enhancement noise evaluation",
+      "count": 13
+    }
+  ],
+  "usage_calls": [
+    {
+      "stage": "query_planning",
+      "usage": {
+        "inputTokens": 250,
+        "outputTokens": 156,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "totalTokens": 406
+      }
+    },
+    {
+      "stage": "example_review",
+      "usage": {
+        "inputTokens": 2310,
+        "outputTokens": 2972,
+        "cacheReadTokens": 256,
+        "cacheWriteTokens": 0,
+        "totalTokens": 5538
+      }
+    }
+  ],
+  "total_usage": {
+    "inputTokens": 2560,
+    "outputTokens": 3128
+  },
+  "provider": "deepseek-account",
+  "model": "deepseek-flash",
+  "limit_claims": 2,
+  "limit_sources": 4,
+  "hints": []
+}

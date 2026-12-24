@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-lens"
+version = "0.10.0"
+description = "A local-first claim-to-evidence verifier for reading notes and research drafts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["pypdf>=4.0"]
+
+[project.scripts]
+evidence-lens = "evidence_lens.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["evidence_lens*"]

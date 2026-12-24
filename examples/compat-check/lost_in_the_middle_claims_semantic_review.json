@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-23T15:14:46.926Z",
+  "reviews": [
+    {
+      "claim_id": "C1",
+      "verdict": "supported",
+      "explanation": "候选证据原文与该主张表述完全一致，明确指出相关信息位于上下文开头或结尾时性能往往最高。",
+      "supporting_quote": "performance is often highest when relevant information occurs at the beginning or end of the input context",
+      "quote_verified": true,
+      "confidence": "high",
+      "rule_status": "likely_supported"
+    }
+  ],
+  "usage": {
+    "inputTokens": 161,
+    "outputTokens": 83,
+    "cacheReadTokens": 256,
+    "cacheWriteTokens": 0,
+    "totalTokens": 500
+  },
+  "finish_reason": "stop",
+  "reviewed_claims": 1,
+  "skipped_no_evidence": 5,
+  "provider": "deepseek-account",
+  "model": "deepseek-flash"
+}

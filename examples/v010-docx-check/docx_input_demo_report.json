@@ -1,0 +1,128 @@
+{
+  "schema_version": "0.1",
+  "engine": "evidence-lens-offline-baseline",
+  "generated_at": "2026-12-23T16:24:10+00:00",
+  "draft": "C:\\Users\\Lenovo\\Documents\\deepseek-harness\\default-workspace\\evidence-lens\\examples\\drafts\\docx_input_demo.docx",
+  "thresholds": {
+    "strong_coverage": 0.68,
+    "partial_coverage": 0.38,
+    "conflict_coverage": 0.55,
+    "overstated_coverage": 0.45
+  },
+  "top_k": 1,
+  "sources": [
+    {
+      "path": "lost-in-the-middle_2307.03172.pdf",
+      "format": "pdf",
+      "pages": 18,
+      "segments": 412,
+      "warnings": [],
+      "cache_hit": true
+    }
+  ],
+  "summary": {
+    "total_claims": 3,
+    "segments": 412,
+    "statuses": {
+      "likely_supported": 1,
+      "partially_supported": 0,
+      "insufficient_evidence": 2,
+      "possibly_conflicting": 0,
+      "possibly_overstated": 0
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Retrieval-augmented generation combines parametric and non-parametric memory for knowledge-intensive tasks.",
+      "draft_line": 2,
+      "status": "insufficient_evidence",
+      "status_label": "证据不足",
+      "summary": "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+      "topic_coverage": 0.3218,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": false,
+      "missing_terms": [
+        "combine",
+        "intensive",
+        "knowledge",
+        "parametric",
+        "non",
+        "memory"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "C2",
+      "text": "Language model performance is often highest when relevant information occurs at the beginning or end of the input context.",
+      "draft_line": 3,
+      "status": "likely_supported",
+      "status_label": "较可能支持",
+      "summary": "找到关键词覆盖较高的证据句，且未触发明显否定/反义/过强措辞线索；仍需回原文确认语义。",
+      "topic_coverage": 0.9356,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": false,
+      "missing_terms": [
+        "language"
+      ],
+      "evidence": [
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 1,
+          "segment": 5,
+          "quote": "In particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models.",
+          "topic_coverage": 0.9356,
+          "matched_terms": [
+            "highest",
+            "often",
+            "beginn",
+            "occur",
+            "end",
+            "relevant",
+            "information",
+            "performance",
+            "input",
+            "context"
+          ],
+          "missing_terms": [
+            "language"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "这是一段不会被纳入默认演示的中文句子;本文件只用于测试 Word 草稿直接读取。",
+      "draft_line": 4,
+      "status": "insufficient_evidence",
+      "status_label": "证据不足",
+      "summary": "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+      "topic_coverage": 0.0455,
+      "claim_has_negation": true,
+      "claim_has_strong_wording": false,
+      "missing_terms": [
+        "一段",
+        "件只",
+        "入默",
+        "句子",
+        "只用",
+        "接读",
+        "文件",
+        "文句"
+      ],
+      "evidence": []
+    }
+  ],
+  "limitations": [
+    "本报告是离线关键词与启发式线索基线，不是事实裁决，也不能证明主张为真。",
+    "中文按字符二元组、英文按词干匹配；同义改写、跨语言主张和需要多句推理的结论容易漏召回。",
+    "否定词与反义词表是高精度启发式，会受否定范围、转折和上下文影响，必须回原文核对。",
+    "检索范围仅限提供的本地文件；证据不足不等于主张错误。"
+  ]
+}

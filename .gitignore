@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/.tmp/
+**/.cache/
+.evidence-lens-cache/
+evidence-reports/
+*.zip
+.DS_Store

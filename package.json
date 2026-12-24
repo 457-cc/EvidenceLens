@@ -1,0 +1,45 @@
+{
+  "name": "@local/dsh-evidence-lens",
+  "version": "0.10.0",
+  "private": true,
+  "description": "EvidenceLens — evidence checks, online citation/example suggestions and research-writing prompts for DeepSeek Harness",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "online.js",
+    "suggest.js",
+    "semantic.js",
+    "example_suggest.js",
+    "writing_assist.js",
+    "pptx_export.js",
+    "docx_input.js",
+    "references_export.js",
+    "bin",
+    "skills",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "INSTALL.md",
+    "install-windows.cmd",
+    "install-macos-linux.sh",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "pyproject.toml",
+    "requirements.txt",
+    "evidence_lens",
+    "docs",
+    "examples"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

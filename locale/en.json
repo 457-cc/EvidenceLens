@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "EvidenceLens",
+    "description": "Research-writing companion: evidence_lens_check verifies claims against local papers (offline zero-token by default; optional semantic:true uses your configured DSH model; drafts can be .md/.txt/.docx). evidence_lens_suggest_citations searches Crossref/OpenAlex/arXiv for candidate citations and annotations, and exports BibTeX/RIS. evidence_lens_suggest_examples suggests concrete examples from retrieved abstracts. evidence_lens_research_writing integrates the MIT research-writing-skill's 30 prompts; evidence_lens_export_pptx renders Markdown outlines as editable PowerPoint. All outputs are leads to verify, never fact verdicts."
+  }
+}

@@ -1,0 +1,9 @@
+# EvidenceLens portable config.
+# Python is auto-detected: explicit config/env -> DSH bundled Python (with pypdf) -> python3/python.
+# Optional override for unusual installs: add `pythonPath: '...'` under config.
+# Or set env DSH_EVIDENCE_LENS_PYTHON. Windows users can run install-windows.cmd first.
+- insert:
+    - id: evidence-lens
+      name: '@local/dsh-evidence-lens'
+      config:
+        topK: 3

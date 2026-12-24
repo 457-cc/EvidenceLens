@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "EvidenceLens 证据核验",
+    "description": "科研写作辅助：evidence_lens_check 对照本地论文核验主张（可选 semantic:true 用 DSH 模型复核；草稿支持 .md/.txt/.docx）；evidence_lens_suggest_citations 显式联网找候选文献并建议引用与注释，同时导出 BibTeX/RIS（只读正文段落/表格）；evidence_lens_suggest_examples 读草稿建议例子；evidence_lens_research_writing 集成 MIT 开源 30 个写作 Prompt；evidence_lens_export_pptx 把 Markdown 大纲确定性渲染为可编辑 .pptx。所有结果都需回原文确认，不是事实裁决。"
+  }
+}

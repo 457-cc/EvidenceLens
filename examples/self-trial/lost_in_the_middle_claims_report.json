@@ -1,0 +1,546 @@
+{
+  "schema_version": "0.1",
+  "engine": "evidence-lens-offline-baseline",
+  "generated_at": "2026-12-20T16:14:00+00:00",
+  "draft": "C:\\Users\\Lenovo\\Documents\\deepseek-harness\\default-workspace\\evidence-lens\\examples\\drafts\\lost_in_the_middle_claims.md",
+  "thresholds": {
+    "strong_coverage": 0.68,
+    "partial_coverage": 0.38,
+    "conflict_coverage": 0.55,
+    "overstated_coverage": 0.45
+  },
+  "top_k": 3,
+  "sources": [
+    {
+      "path": "lost-in-the-middle_2307.03172.pdf",
+      "format": "pdf",
+      "pages": 18,
+      "segments": 412,
+      "warnings": [],
+      "cache_hit": false
+    }
+  ],
+  "summary": {
+    "total_claims": 6,
+    "segments": 412,
+    "statuses": {
+      "likely_supported": 2,
+      "partially_supported": 0,
+      "insufficient_evidence": 1,
+      "possibly_conflicting": 1,
+      "possibly_overstated": 2
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Language model performance is often highest when relevant information occurs at the beginning or end of the input context.",
+      "draft_line": 5,
+      "status": "likely_supported",
+      "status_label": "较可能支持",
+      "summary": "找到关键词覆盖较高的证据句，且未触发明显否定/反义/过强措辞线索；仍需回原文确认语义。",
+      "topic_coverage": 0.9356,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": false,
+      "missing_terms": [
+        "language"
+      ],
+      "evidence": [
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 1,
+          "segment": 5,
+          "quote": "In particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models.",
+          "topic_coverage": 0.9356,
+          "matched_terms": [
+            "highest",
+            "often",
+            "beginn",
+            "occur",
+            "end",
+            "relevant",
+            "information",
+            "performance",
+            "input",
+            "context"
+          ],
+          "missing_terms": [
+            "language"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        },
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 2,
+          "segment": 22,
+          "quote": "Furthermore, we observe a distinctive U-shaped performance curve (Figure 1); language model performance is highest when relevant information occurs at the very beginning (primacy bias) or end of its input context (recency bias), and performance significantly degrades when models must access and use information in the middle of their input context (§2.3).",
+          "topic_coverage": 0.88,
+          "matched_terms": [
+            "highest",
+            "beginn",
+            "occur",
+            "end",
+            "relevant",
+            "information",
+            "performance",
+            "language",
+            "input",
+            "context"
+          ],
+          "missing_terms": [
+            "often"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        },
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 5,
+          "segment": 109,
+          "quote": "…76.1% Claude-1.3 (100K) 48.2% 76.4% Table 1: Closed-book and oracle accuracy of language models on the multi-document question answering task. shaped performance curve—models are often much better at using relevant information that occurs at the very beginning (primacy bias) and very end of contexts (recency bias), and suffer degraded performance when forced to use information within the middle of its input context.",
+          "topic_coverage": 0.8772,
+          "matched_terms": [
+            "often",
+            "beginn",
+            "occur",
+            "end",
+            "relevant",
+            "information",
+            "performance",
+            "language",
+            "input",
+            "context"
+          ],
+          "missing_terms": [
+            "highest"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Performance on multi-document question answering degrades when the relevant document is placed in the middle of the input context.",
+      "draft_line": 6,
+      "status": "likely_supported",
+      "status_label": "较可能支持",
+      "summary": "找到关键词覆盖较高的证据句，且未触发明显否定/反义/过强措辞线索；仍需回原文确认语义。",
+      "topic_coverage": 0.7717,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": false,
+      "missing_terms": [
+        "plac",
+        "multi"
+      ],
+      "evidence": [
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 1,
+          "segment": 10,
+          "quote": "…at using relevant information that occurs at the very beginning (primacy bias) or end of its input context (recency bias), and performance degrades significantly when models must access and use information located in the middle of its input context. relevant documents from a search engine, database query results, etc; Petroni et al., 2020; Ram et al., 2023; Shi et al., 2023; Mallen et al., 2023; Schick et al., 2023,…",
+          "topic_coverage": 0.7717,
+          "matched_terms": [
+            "degrade",
+            "middle",
+            "question",
+            "relevant",
+            "answer",
+            "performance",
+            "document",
+            "input",
+            "context"
+          ],
+          "missing_terms": [
+            "plac",
+            "multi"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        },
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 15,
+          "segment": 388,
+          "quote": "…20th Position of Document with the Answer 50 60 70 80 90Accuracy 20 T otal Retrieved Documents (~4K tokens, 500 question sample) claude-1.3 claude-1.3-100k gpt-3.5-turbo-0613 gpt-3.5-turbo-16k-0613 mpt-30b-instruct longchat-13b-16k gpt-4-0613 Figure 15: Although GPT-4 has higher absolute performance than other models, its performance still degrades when relevant information occurs in the middle of the input context.",
+          "topic_coverage": 0.7717,
+          "matched_terms": [
+            "degrade",
+            "middle",
+            "question",
+            "relevant",
+            "answer",
+            "performance",
+            "document",
+            "input",
+            "context"
+          ],
+          "missing_terms": [
+            "plac",
+            "multi"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        },
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 7,
+          "segment": 143,
+          "quote": "Our multi-document question answering and keyvalue retrieval results show that language models struggle to robustly access and use information in long input contexts, since performance degrades significantly when changing the position of relevant information.",
+          "topic_coverage": 0.7575,
+          "matched_terms": [
+            "degrade",
+            "multi",
+            "question",
+            "relevant",
+            "answer",
+            "performance",
+            "document",
+            "input",
+            "context"
+          ],
+          "missing_terms": [
+            "plac",
+            "middle"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "Extended-context models are better than their non-extended counterparts at using their input context.",
+      "draft_line": 7,
+      "status": "possibly_conflicting",
+      "status_label": "可能冲突",
+      "summary": "找到高度相关表述，但否认/否定倾向不同。请回原文核对否定范围或比较方向。",
+      "topic_coverage": 1.0,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": false,
+      "missing_terms": [],
+      "evidence": [
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 6,
+          "segment": 120,
+          "quote": "The relevant key-value pair for answering the query is bolded here within the input context for clarity. indicate that extended-context models are not necessarily better than their non-extended counterparts at using their input context.",
+          "topic_coverage": 1.0,
+          "matched_terms": [
+            "counterpart",
+            "non",
+            "extend",
+            "better",
+            "input",
+            "context",
+            "model"
+          ],
+          "missing_terms": [],
+          "polarity_difference": true,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "主张与证据句的否定线索不同，需确认否定范围"
+          ]
+        },
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 2,
+          "segment": 24,
+          "quote": "Furthermore, we find that models often have identical performance to their extended-context counterparts, indicating that extended-context models are not necessarily better at using their input context (§2.3).",
+          "topic_coverage": 0.7853,
+          "matched_terms": [
+            "counterpart",
+            "extend",
+            "better",
+            "input",
+            "context",
+            "model"
+          ],
+          "missing_terms": [
+            "non"
+          ],
+          "polarity_difference": true,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "主张与证据句的否定线索不同，需确认否定范围"
+          ]
+        },
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 5,
+          "segment": 113,
+          "quote": "When the input context fits in the context window of both a model and its extended-context counterpart, we see that performance between them is nearly identical.",
+          "topic_coverage": 0.6382,
+          "matched_terms": [
+            "counterpart",
+            "extend",
+            "input",
+            "context",
+            "model"
+          ],
+          "missing_terms": [
+            "non",
+            "better"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Increasing the number of retrieved documents always improves reader model performance.",
+      "draft_line": 8,
+      "status": "possibly_overstated",
+      "status_label": "相关，但表述可能过强",
+      "summary": "找到相关证据，但主张含绝对化措辞，而证据使用了程度、可能性或限定性表述。",
+      "topic_coverage": 0.6635,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": true,
+      "missing_terms": [
+        "alway",
+        "number",
+        "model"
+      ],
+      "evidence": [
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 10,
+          "segment": 196,
+          "quote": "Using more than 20 retrieved documents only marginally improves reader performance ( ∼1.5% for GPT-3.5- Turbo and∼1% for Claude-1.3), while significantly increasing the input context length (and thus latency and cost).",
+          "topic_coverage": 0.6635,
+          "matched_terms": [
+            "increas",
+            "reader",
+            "improve",
+            "retriev",
+            "performance",
+            "document"
+          ],
+          "missing_terms": [
+            "alway",
+            "number",
+            "model"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": true,
+          "reasons": [
+            "主张含绝对化措辞，证据句含限定/程度措辞"
+          ]
+        },
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 9,
+          "segment": 190,
+          "quote": "We evaluate retriever recall and reader accuracy (whether any of the annotated answers appear in the predicted output) as a function of the number of retrieved documents k.",
+          "topic_coverage": 0.4262,
+          "matched_terms": [
+            "reader",
+            "number",
+            "retriev",
+            "document"
+          ],
+          "missing_terms": [
+            "increas",
+            "alway",
+            "improve",
+            "performance",
+            "model"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        },
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 10,
+          "segment": 193,
+          "quote": "5 10 20 30 40 50 Number of Retrieved Docs 50 60 70 80 90Metric claude-1.3 claude-1.3-100k gpt-3.5-turbo-0613 gpt-3.5-turbo-16k-0613 mpt-30b-instruct longchat-13b-16k contriever recall Figure 11: Retriever recall and model performance as a function of the number of retrieved documents.",
+          "topic_coverage": 0.4106,
+          "matched_terms": [
+            "number",
+            "retriev",
+            "performance",
+            "document",
+            "model"
+          ],
+          "missing_terms": [
+            "increas",
+            "alway",
+            "reader",
+            "improve"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "The authors propose a reinforcement learning algorithm that trains a new retriever from scratch and eliminates hallucination.",
+      "draft_line": 9,
+      "status": "insufficient_evidence",
+      "status_label": "证据不足",
+      "summary": "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+      "topic_coverage": 0.1572,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": true,
+      "missing_terms": [
+        "author",
+        "eliminate",
+        "hallucination",
+        "scratch",
+        "algorithm",
+        "new",
+        "retriever",
+        "train"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "C6",
+      "text": "Query-aware contextualization substantially improves performance on the multi-document question answering task.",
+      "draft_line": 10,
+      "status": "possibly_overstated",
+      "status_label": "相关，但表述可能过强",
+      "summary": "找到相关证据，但主张含绝对化措辞，而证据使用了程度、可能性或限定性表述。",
+      "topic_coverage": 0.8541,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": true,
+      "missing_terms": [
+        "substantially"
+      ],
+      "evidence": [
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 8,
+          "segment": 165,
+          "quote": "Despite the significant impact on keyvalue retrieval performance, query-aware contextualization minimally affects performance trends in the multi-document question answering task (Figure 9); it slightly improves performance when the relevant information is located at the very beginning of the input context, but slightly decreases performance in other settings.",
+          "topic_coverage": 0.8541,
+          "matched_terms": [
+            "improve",
+            "aware",
+            "contextualization",
+            "query",
+            "multi",
+            "task",
+            "question",
+            "answer",
+            "performance",
+            "document"
+          ],
+          "missing_terms": [
+            "substantially"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": true,
+          "reasons": [
+            "主张含绝对化措辞，证据句含限定/程度措辞"
+          ]
+        },
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 8,
+          "segment": 160,
+          "quote": "…-0613 mpt-30b-instruct longchat-13b-16k Figure 9: Query-aware contextualization (placing the query before and after the documents) does not substantially improve robustness of language models to changing the position of relevant information in multidocument QA; performance slightly increases when relevant information occurs at the very beginning, but otherwise slightly decreases. of the prompt and decoder-only models…",
+          "topic_coverage": 0.7646,
+          "matched_terms": [
+            "substantially",
+            "improve",
+            "aware",
+            "contextualization",
+            "query",
+            "answer",
+            "performance",
+            "document"
+          ],
+          "missing_terms": [
+            "multi",
+            "task",
+            "question"
+          ],
+          "polarity_difference": true,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "主张与证据句的否定线索不同，需确认否定范围"
+          ]
+        },
+        {
+          "source": "lost-in-the-middle_2307.03172.pdf",
+          "page": 7,
+          "segment": 156,
+          "quote": "4.2 Effect of Query-Aware Contextualization Our multi-document QA and key-value retrieval experiments place the query (i.e., question to answer or key to retrieve) after the data to process (i.e., the documents or the key-value pairs).",
+          "topic_coverage": 0.5989,
+          "matched_terms": [
+            "aware",
+            "contextualization",
+            "query",
+            "multi",
+            "question",
+            "answer",
+            "document"
+          ],
+          "missing_terms": [
+            "substantially",
+            "improve",
+            "task",
+            "performance"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "本报告是离线关键词与启发式线索基线，不是事实裁决，也不能证明主张为真。",
+    "中文按字符二元组、英文按词干匹配；同义改写、跨语言主张和需要多句推理的结论容易漏召回。",
+    "否定词与反义词表是高精度启发式，会受否定范围、转折和上下文影响，必须回原文核对。",
+    "检索范围仅限提供的本地文件；证据不足不等于主张错误。"
+  ]
+}

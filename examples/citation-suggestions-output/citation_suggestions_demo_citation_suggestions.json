@@ -1,0 +1,252 @@
+{
+  "schema_version": "0.2",
+  "generated_at": "2026-12-22T15:28:07.686Z",
+  "draft": "C:\\Users\\Lenovo\\Documents\\deepseek-harness\\default-workspace\\evidence-lens\\examples\\drafts\\citation_suggestions_demo.md",
+  "limit_claims": 3,
+  "limit_sources": 3,
+  "online": true,
+  "sources_searched": [
+    "Crossref",
+    "OpenAlex",
+    "arXiv"
+  ],
+  "summary": {
+    "total_claims": 3,
+    "with_suggestions": 3,
+    "no_candidates": 0
+  },
+  "suggestions": [
+    {
+      "claim_id": "S1",
+      "draft_line": 5,
+      "claim_text": "Contrast-limited adaptive histogram equalization (CLAHE) improves local contrast while limiting noise amplification in low-light images.",
+      "status": "suggestions",
+      "candidates": [
+        {
+          "title": "Contrast Limited Adaptive Local Histogram Equalization Method for Poor Contrast Image Enhancement",
+          "authors": "Ibrahim Majid Mohammed",
+          "year": "2025",
+          "venue": "IEEE Access",
+          "doi": "10.1109/access.2025.3558506",
+          "url": "https://doi.org/10.1109/access.2025.3558506",
+          "abstract": "Contrast limited adaptive histogram equalization (CLAHE) is a widely utilised method for image enhancement due to its speed and simplicity. However, this method faces two major limitations, namely, the requirement of manual parameter setting (i.e. clip limit and window size) and the use of a single fixed weight for enhancement, which lead to artifacts in some regions of the enhanced images. A number of approaches are used to overcome these limitations. However, each approach has its gaps, such as complexity, parameter tuning sensitivity, dependence on initial image quality and long computational time. Furthermore, most methods may perform poorly well on images with different types. In response to these limitations, a new modified version of CLAHE called contrast limited adaptive local histogram equalisation (CLALHE) was introduced. This method is designed to improve poor image contrast locally and adaptively without relying on user knowledge. First, CLALHE adaptively determines optimum parameters. Secondly, CLALHE partitions the input image into subimages to emphasise and enhance local features. Finally, the enhanced subimages are combined to create the resultant image. The effects of local and adaptive concepts were systematically explored to identify the optimal parameters and validate the performance using three datasets (DIARETDB1, Pasadena-Houses 2000 and Faces 1999). Qualitative assessments demonstrated the excellent performance of CLALHE and showcased enhanced images with improved contrast, better-defined details and less time consumption. Quantitative evaluation further confirmed the efficacy of CLALHE, which surpasses other methods in terms of peak signal-to-noise ratio, entropy, absolute mean brightness error, structure similarity index, contrast improvement index and root mean square error, across various image types.",
+          "source": "OpenAlex",
+          "citations": 125,
+          "overlap": 0.75,
+          "rank_score": 0.918,
+          "matched_terms": [
+            "contrast",
+            "limit",
+            "adaptive",
+            "histogram",
+            "equalization",
+            "clahe",
+            "local",
+            "noise",
+            "image"
+          ],
+          "annotation": "针对这一表述，可先参考《Contrast Limited Adaptive Local Histogram Equalization Method for Poor Contrast Image Enhancement》（Ibrahim Majid Mohammed，2025），并回原文确认其是否真的支持本句。"
+        },
+        {
+          "title": "Neutron Imaging Enhancement for Lithium Batteries Based on Swin-Transformer and Image Fusion",
+          "authors": "Hansheng Ding",
+          "year": "2026",
+          "venue": "arXiv",
+          "doi": "2611.29479",
+          "url": "http://arxiv.org/abs/2611.29479v1",
+          "abstract": "Neutron imaging is highly sensitive to light elements such as lithium and is therefore valuable for non-destructive testing (NDT) and analyzing internal structural evolution in lithium batteries. However, limited neutron-source flux and detector performance often result in images with mixed noise, low contrast, and blurred edges, hindering accurate assessment of battery internal states. To address these issues, this paper proposes a lithium-battery neutron image enhancement method combining an improved Swin-Transformer with spatial-domain image fusion. First, an improved Swin-Transformer incorporating Multi-Dconv Head Transposed Attention (MDTA) and Global Response Normalization (GRN) extracts and reconstructs image features to suppress high-density white spots and Gaussian-Poisson mixed noise. Second, guided filtering and a gradient-adaptive mask are used for selective edge enhancement, while Contrast Limited Adaptive Histogram Equalization (CLAHE) improves local contrast. Finally, a spatial-frequency (SF)-based local block-weighted fusion mechanism adaptively combines the edge-enhanced and contrast-equalized images to preserve microscopic details while suppressing noise. Experiments show that, compared with BM3D, DnCNN, and GAN, the proposed method achieves strong performance in full-reference and no-reference evaluations. Its best PSNR and SSIM reach 33.0517 dB and 0.9637, respectively, while the NR-IQA and Natural Image Quality Evaluator (NIQE) scores are as low as 0.1794 and 4.0974. The method reduces artifacts and over smoothing, improving the visual fidelity and structural identifiability of lithium-battery neutron images.",
+          "source": "arXiv",
+          "citations": 0,
+          "overlap": 0.9167,
+          "rank_score": 0.9167,
+          "matched_terms": [
+            "contrast",
+            "limit",
+            "adaptive",
+            "histogram",
+            "equalization",
+            "clahe",
+            "local",
+            "noise",
+            "low",
+            "light"
+          ],
+          "annotation": "针对这一表述，可先参考《Neutron Imaging Enhancement for Lithium Batteries Based on Swin-Transformer and Image Fusion》（Hansheng Ding，2026），并回原文确认其是否真的支持本句。"
+        },
+        {
+          "title": "Automatic Contrast-Limited Adaptive Histogram Equalization With Dual Gamma Correction",
+          "authors": "Yakun Chang",
+          "year": "2018",
+          "venue": "IEEE Access",
+          "doi": "10.1109/access.2018.2797872",
+          "url": "https://doi.org/10.1109/access.2018.2797872",
+          "abstract": "We propose automatic contrast-limited adaptive histogram equalization (CLAHE) for image contrast enhancement. We automatically set the clip point for CLAHE based on textureness of a block. Also, we introduce dual gamma correction into CLAHE to achieve contrast enhancement while preserving naturalness. First, we redistribute the histogram of the block in CLAHE based on the dynamic range of each block. Second, we perform dual gamma correction to enhance the luminance, especially in dark regions while reducing over-enhancement artifacts. Since automatic CLAHE adaptively enhances contrast in each block while boosting luminance, it is very effective in enhancing dark images and daylight ones with strong dark shadows. Moreover, automatic CLAHE is computationally efficient, i.e., more than 35 frames/s at 1024 × 682 resolution, due to the independent block processing for contrast enhancement. Experimental results demonstrate that automatic CLAHE with dual gamma correction achieves good performance in contrast enhancement and outperforms state-of-the-art methods in terms of visual quality and quantitative measures.",
+          "source": "OpenAlex",
+          "citations": 363,
+          "overlap": 0.5833,
+          "rank_score": 0.7882,
+          "matched_terms": [
+            "contrast",
+            "limit",
+            "adaptive",
+            "histogram",
+            "equalization",
+            "clahe",
+            "image"
+          ],
+          "annotation": "针对这一表述，可先参考《Automatic Contrast-Limited Adaptive Histogram Equalization With Dual Gamma Correction》（Yakun Chang，2018），并回原文确认其是否真的支持本句。"
+        }
+      ],
+      "query": "Contrast limited adaptive histogram equalization CLAHE local noise amplification light images"
+    },
+    {
+      "claim_id": "S2",
+      "draft_line": 6,
+      "claim_text": "Retrieval-augmented generation combines parametric and non-parametric memory for knowledge-intensive tasks.",
+      "status": "suggestions",
+      "candidates": [
+        {
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "authors": "Patrick Lewis",
+          "year": "2020",
+          "venue": "neural information processing systems",
+          "doi": "10.48550/arxiv.2005.11401",
+          "url": "https://doi.org/10.48550/arxiv.2005.11401",
+          "abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+          "source": "OpenAlex",
+          "citations": 34635,
+          "overlap": 1,
+          "rank_score": 1.3632,
+          "matched_terms": [
+            "retrieval",
+            "augment",
+            "generation",
+            "parametric",
+            "non",
+            "memory",
+            "knowledge",
+            "intensive"
+          ],
+          "annotation": "针对这一表述，可先参考《Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks》（Patrick Lewis，2020），并回原文确认其是否真的支持本句。"
+        },
+        {
+          "title": "RAG-DDR: Optimizing Retrieval-Augmented Generation Using Differentiable Data Rewards",
+          "authors": "Xinze Li",
+          "year": "2024",
+          "venue": "arXiv",
+          "doi": "2410.13509",
+          "url": "http://arxiv.org/abs/2410.13509v2",
+          "abstract": "Retrieval-Augmented Generation (RAG) has proven its effectiveness in mitigating hallucinations in Large Language Models (LLMs) by retrieving knowledge from external resources. To adapt LLMs for the RAG systems, current approaches use instruction tuning to optimize LLMs, improving their ability to utilize retrieved knowledge. This supervised fine-tuning (SFT) approach focuses on equipping LLMs to handle diverse RAG tasks using different instructions. However, it trains RAG modules to overfit training signals and overlooks the varying data preferences among agents within the RAG system. In this paper, we propose a Differentiable Data Rewards (DDR) method, which end-to-end trains RAG systems by aligning data preferences between different RAG modules. DDR works by collecting the rewards to optimize each agent in the RAG system with the rollout method, which prompts agents to sample some potential responses as perturbations, evaluates the impact of these perturbations on the whole RAG system, and subsequently optimizes the agent to produce outputs that improve the performance of the RAG system. Our experiments on various knowledge-intensive tasks demonstrate that DDR significantly outperforms the SFT method, particularly for LLMs with smaller-scale parameters that depend more on the retrieved knowledge. Additionally, DDR exhibits a stronger capability to align the data preference between RAG modules. The DDR method makes the generation module more effective in extracting key information from documents and mitigating conflicts between parametric memory and external knowledge. All codes are available at https://github.com/OpenMatch/RAG-DDR.",
+          "source": "arXiv",
+          "citations": 0,
+          "overlap": 0.875,
+          "rank_score": 0.875,
+          "matched_terms": [
+            "retrieval",
+            "augment",
+            "generation",
+            "parametric",
+            "memory",
+            "knowledge",
+            "intensive"
+          ],
+          "annotation": "针对这一表述，可先参考《RAG-DDR: Optimizing Retrieval-Augmented Generation Using Differentiable Data Rewards》（Xinze Li，2024），并回原文确认其是否真的支持本句。"
+        },
+        {
+          "title": "Reverse Image Retrieval Cues Parametric Memory in Multimodal LLMs",
+          "authors": "Jialiang Xu",
+          "year": "2024",
+          "venue": "arXiv",
+          "doi": "2405.18740",
+          "url": "http://arxiv.org/abs/2405.18740v1",
+          "abstract": "Despite impressive advances in recent multimodal large language models (MLLMs), state-of-the-art models such as from the GPT-4 suite still struggle with knowledge-intensive tasks. To address this, we consider Reverse Image Retrieval (RIR) augmented generation, a simple yet effective strategy to augment MLLMs with web-scale reverse image search results. RIR robustly improves knowledge-intensive visual question answering (VQA) of GPT-4V by 37-43%, GPT-4 Turbo by 25-27%, and GPT-4o by 18-20% in terms of open-ended VQA evaluation metrics. To our surprise, we discover that RIR helps the model to better access its own world knowledge. Concretely, our experiments suggest that RIR augmentation helps by providing further visual and textual cues without necessarily containing the direct answer to a query. In addition, we elucidate cases in which RIR can hurt performance and conduct a human evaluation. Finally, we find that the overall advantage of using RIR makes it difficult for an agent that can choose to use RIR to perform better than an approach where RIR is the default setting.",
+          "source": "arXiv",
+          "citations": 0,
+          "overlap": 0.875,
+          "rank_score": 0.875,
+          "matched_terms": [
+            "retrieval",
+            "augment",
+            "generation",
+            "parametric",
+            "memory",
+            "knowledge",
+            "intensive"
+          ],
+          "annotation": "针对这一表述，可先参考《Reverse Image Retrieval Cues Parametric Memory in Multimodal LLMs》（Jialiang Xu，2024），并回原文确认其是否真的支持本句。"
+        }
+      ],
+      "query": "Retrieval augmented generation parametric memory knowledge intensive"
+    },
+    {
+      "claim_id": "S3",
+      "draft_line": 7,
+      "claim_text": "Large language models often perform best when relevant information appears at the beginning or end of long contexts.",
+      "status": "suggestions",
+      "candidates": [
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "authors": "Nelson F. Liu",
+          "year": "2024",
+          "venue": "Transactions of the Association for Computational Linguistics",
+          "doi": "10.1162/tacl_a_00638",
+          "url": "https://doi.org/10.1162/tacl_a_00638",
+          "abstract": "While recent language models have the ability to take long contexts as input, relatively little is known about how well they use longer context. We analyze the performance of language models on two tasks that require identifying relevant information in their input contexts: multi-document question answering and key-value retrieval. We find that performance can degrade significantly when changing the position of relevant information, indicating that current language models do not robustly make use of information in long input contexts. In particular, we observe that performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models. Our analysis provides a better understanding of how language models use their input context and provides new evaluation protocols for future long-context language models.",
+          "source": "OpenAlex",
+          "citations": 8650,
+          "overlap": 1,
+          "rank_score": 1.315,
+          "matched_terms": [
+            "relevant",
+            "beginn",
+            "end",
+            "long",
+            "context"
+          ],
+          "annotation": "针对这一表述，可先参考《Lost in the Middle: How Language Models Use Long Contexts》（Nelson F. Liu，2024），并回原文确认其是否真的支持本句。"
+        },
+        {
+          "title": "Found in the middle: Calibrating Positional Attention Bias Improves Long Context Utilization",
+          "authors": "Cheng-Yu Hsieh",
+          "year": "2024",
+          "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+          "doi": "10.18653/v1/2024.findings-acl.890",
+          "url": "https://doi.org/10.18653/v1/2024.findings-acl.890",
+          "abstract": "Large language models (LLMs), even when specifically trained to process long input contexts, struggle to capture relevant information located in the middle of their input. This phenomenon has been known as the lost-in-the-middle problem. In this work, we make three contributions. First, we set out to understand the factors that cause this phenomenon. In doing so, we establish a connection between lost-in-the-middle to LLMs’ intrinsic attention bias: LLMs exhibit an U-shaped attention bias where the tokens at the beginning and at the end of its input receive higher attention, regardless of their relevance. Second, we mitigate this positional bias through a calibration mechanism, found-in-the-middle, that allows the model to attend to contexts faithfully according to their relevance, even though when they are in the middle. Third, we show found-in-the-middle not only achieves better performance in locating relevant information within a long context, but also eventually leads to improved retrieval-augmented generation (RAG) performance across various tasks, outperforming existing methods by up to 10 percentage point. These findings open up future directions in understanding LLM attention bias and its potential consequences.",
+          "source": "OpenAlex",
+          "citations": 224,
+          "overlap": 1,
+          "rank_score": 1.1882,
+          "matched_terms": [
+            "relevant",
+            "beginn",
+            "end",
+            "long",
+            "context"
+          ],
+          "annotation": "针对这一表述，可先参考《Found in the middle: Calibrating Positional Attention Bias Improves Long Context Utilization》（Cheng-Yu Hsieh，2024），并回原文确认其是否真的支持本句。"
+        },
+        {
+          "title": "LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression",
+          "authors": "Huiqiang Jiang",
+          "year": "2024",
+          "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+          "doi": "10.18653/v1/2024.acl-long.91",
+          "url": "https://doi.org/10.18653/v1/2024.acl-long.91",
+          "abstract": "In long context scenarios, large language models (LLMs) face three main challenges: higher computational cost, performance reduction, and position bias. Research indicates that LLM performance hinges on the density and position of key information in the input prompt. Inspired by these findings, we propose LongLLMLingua for prompt compression towards improving LLMs’ perception of the key information to simultaneously address the three challenges. Our extensive evaluation across various long context scenarios demonstrates that LongLLMLingua not only enhances performance but also significantly reduces costs and latency. For instance, in the NaturalQuestions benchmark, LongLLMLingua boosts performance by up to 21.4% with around 4x fewer tokens in GPT-3.5-Turbo, leading to substantial cost savings. It achieves a 94.0% cost reduction in the LooGLE benchmark. Moreover, when compressing prompts of about 10k tokens at ratios of 2x-6x, LongLLMLingua can accelerate end-to-end latency by 1.4x-2.6x.",
+          "source": "OpenAlex",
+          "citations": 918,
+          "overlap": 0.6,
+          "rank_score": 0.8371,
+          "matched_terms": [
+            "end",
+            "long",
+            "context"
+          ],
+          "annotation": "针对这一表述，可先参考《LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression》（Huiqiang Jiang，2024），并回原文确认其是否真的支持本句。"
+        }
+      ],
+      "query": "relevant beginning long contexts"
+    }
+  ]
+}

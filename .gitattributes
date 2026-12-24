@@ -1,0 +1,15 @@
+* text=auto
+*.cmd text eol=crlf
+*.sh text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.bib text eol=lf
+*.ris text eol=lf
+*.docx binary
+*.pptx binary
+*.pdf binary
+*.zip binary

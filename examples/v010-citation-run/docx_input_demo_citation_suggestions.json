@@ -1,0 +1,92 @@
+{
+  "schema_version": "0.2",
+  "generated_at": "2026-12-23T16:25:18.590Z",
+  "draft": "C:\\Users\\Lenovo\\Documents\\deepseek-harness\\default-workspace\\evidence-lens\\examples\\drafts\\docx_input_demo.docx",
+  "limit_claims": 1,
+  "limit_sources": 2,
+  "online": true,
+  "sources_searched": [
+    "Crossref",
+    "OpenAlex",
+    "arXiv"
+  ],
+  "summary": {
+    "total_claims": 1,
+    "with_suggestions": 1,
+    "no_candidates": 0
+  },
+  "suggestions": [
+    {
+      "claim_id": "S1",
+      "draft_line": 2,
+      "claim_text": "Retrieval-augmented generation combines parametric and non-parametric memory for knowledge-intensive tasks.",
+      "status": "suggestions",
+      "candidates": [
+        {
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "authors": "Anirudh Gannarapu",
+          "author_list": [
+            "Anirudh Gannarapu"
+          ],
+          "year": "2026",
+          "venue": "Mathematics for Applications",
+          "doi": "10.66838/ma.276",
+          "url": "https://doi.org/10.66838/ma.276",
+          "abstract": "Knowledge-intensive natural language processing (NLP) tasks require systems to answer questions, explain facts, verify claims, summarize specialist material, and generate responses that depend on information beyond the immediate input. Large language models (LLMs) provide fluent generation and broad learned knowledge, yet their parametric memory can be incomplete, difficult to update, and weakly attributable to identifiable sources. Retrieval-augmented generation (RAG) addresses this limitation by connecting a generative model to an external, searchable knowledge collection at inference time. This paper presents a structured study of the RAG paradigm, following the research-paper organization of the supplied reference document while adapting the subject to knowledge-intensive NLP. It explains the architecture, document preparation, sparse and dense retrieval, ranking, context construction, grounded generation, and evidence-based evaluation. A methodological framework is proposed for comparing a parametric-only baseline, dense retrieval, sparse retrieval, hybrid retrieval, and hybrid retrieval with reranking. The evaluation protocol covers retrieval recall and precision, answer exact match and token-level F1, semantic relevance, faithfulness, citation support, latency, and computational cost. Because no executable corpus, model endpoint, or experiment logs were supplied, numerical comparison plots in this manuscript are explicitly illustrative and are not reported as measured experimental findings. The analysis synthesizes foundational RAG research, knowledge-intensive benchmarks, and recent evaluation literature. It argues that reliable RAG depends not merely on adding a vector database, but on the coordinated design of the corpus, chunking strategy, retriever, ranking policy, prompt, generator, citation mechanism, and evaluation process. The paper concludes with a reproducible experimental plan and identifies open challenges in multi-hop reasoning, temporal knowledge, multilingual retrieval, privacy, prompt injection, and trustworthy attribution.",
+          "source": "Crossref",
+          "citations": 0,
+          "overlap": 0.875,
+          "rank_score": 0.875,
+          "matched_terms": [
+            "retrieval",
+            "augment",
+            "generation",
+            "parametric",
+            "memory",
+            "knowledge",
+            "intensive"
+          ],
+          "annotation": "针对这一表述，可先参考《Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks》（Anirudh Gannarapu，2026），并回原文确认其是否真的支持本句。"
+        },
+        {
+          "title": "RAG-DDR: Optimizing Retrieval-Augmented Generation Using Differentiable Data Rewards",
+          "authors": "Xinze Li",
+          "author_list": [
+            "Xinze Li",
+            "Sen Mei",
+            "Zhenghao Liu",
+            "Yukun Yan",
+            "Shuo Wang",
+            "Shi Yu",
+            "Zheni Zeng",
+            "Hao Chen",
+            "Ge Yu",
+            "Zhiyuan Liu",
+            "Maosong Sun",
+            "Chenyan Xiong"
+          ],
+          "year": "2024",
+          "venue": "arXiv",
+          "doi": "2410.13509",
+          "url": "http://arxiv.org/abs/2410.13509v2",
+          "abstract": "Retrieval-Augmented Generation (RAG) has proven its effectiveness in mitigating hallucinations in Large Language Models (LLMs) by retrieving knowledge from external resources. To adapt LLMs for the RAG systems, current approaches use instruction tuning to optimize LLMs, improving their ability to utilize retrieved knowledge. This supervised fine-tuning (SFT) approach focuses on equipping LLMs to handle diverse RAG tasks using different instructions. However, it trains RAG modules to overfit training signals and overlooks the varying data preferences among agents within the RAG system. In this paper, we propose a Differentiable Data Rewards (DDR) method, which end-to-end trains RAG systems by aligning data preferences between different RAG modules. DDR works by collecting the rewards to optimize each agent in the RAG system with the rollout method, which prompts agents to sample some potential responses as perturbations, evaluates the impact of these perturbations on the whole RAG system, and subsequently optimizes the agent to produce outputs that improve the performance of the RAG system. Our experiments on various knowledge-intensive tasks demonstrate that DDR significantly outperforms the SFT method, particularly for LLMs with smaller-scale parameters that depend more on the retrieved knowledge. Additionally, DDR exhibits a stronger capability to align the data preference between RAG modules. The DDR method makes the generation module more effective in extracting key information from documents and mitigating conflicts between parametric memory and external knowledge. All codes are available at https://github.com/OpenMatch/RAG-DDR.",
+          "source": "arXiv",
+          "citations": 0,
+          "overlap": 0.875,
+          "rank_score": 0.875,
+          "matched_terms": [
+            "retrieval",
+            "augment",
+            "generation",
+            "parametric",
+            "memory",
+            "knowledge",
+            "intensive"
+          ],
+          "annotation": "针对这一表述，可先参考《RAG-DDR: Optimizing Retrieval-Augmented Generation Using Differentiable Data Rewards》（Xinze Li，2024），并回原文确认其是否真的支持本句。"
+        }
+      ],
+      "query": "Retrieval augmented generation parametric memory knowledge intensive"
+    }
+  ]
+}

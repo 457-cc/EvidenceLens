@@ -1,0 +1,387 @@
+{
+  "schema_version": "0.1",
+  "engine": "evidence-lens-offline-baseline",
+  "generated_at": "2026-12-20T15:49:29+00:00",
+  "draft": "C:\\Users\\Lenovo\\Documents\\deepseek-harness\\default-workspace\\evidence-lens\\examples\\zh-demo\\draft.md",
+  "thresholds": {
+    "strong_coverage": 0.68,
+    "partial_coverage": 0.38,
+    "conflict_coverage": 0.55,
+    "overstated_coverage": 0.45
+  },
+  "top_k": 3,
+  "sources": [
+    {
+      "path": "学习笔记.md",
+      "format": "md",
+      "pages": null,
+      "segments": 4,
+      "warnings": [],
+      "cache_hit": false
+    }
+  ],
+  "summary": {
+    "total_claims": 5,
+    "segments": 4,
+    "statuses": {
+      "likely_supported": 1,
+      "partially_supported": 0,
+      "insufficient_evidence": 1,
+      "possibly_conflicting": 1,
+      "possibly_overstated": 2
+    }
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "text": "在线学习算法可以降低通信开销。",
+      "draft_line": 3,
+      "status": "likely_supported",
+      "status_label": "较可能支持",
+      "summary": "找到关键词覆盖较高的证据句，且未触发明显否定/反义/过强措辞线索；仍需回原文确认语义。",
+      "topic_coverage": 1.0,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": false,
+      "missing_terms": [],
+      "evidence": [
+        {
+          "source": "学习笔记.md",
+          "page": null,
+          "segment": 1,
+          "quote": "演示用学习笔记(内部材料) 在线学习算法可以降低通信开销。",
+          "topic_coverage": 1.0,
+          "matched_terms": [
+            "低通",
+            "信开",
+            "开销",
+            "法可",
+            "通信",
+            "降低",
+            "习算",
+            "学习",
+            "算法",
+            "线学"
+          ],
+          "missing_terms": [],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        },
+        {
+          "source": "学习笔记.md",
+          "page": null,
+          "segment": 2,
+          "quote": "然而在非独立同分布数据上,在线学习算法的准确率可能下降。",
+          "topic_coverage": 0.3387,
+          "matched_terms": [
+            "习算",
+            "学习",
+            "算法",
+            "线学"
+          ],
+          "missing_terms": [
+            "低通",
+            "信开",
+            "开销",
+            "法可",
+            "通信",
+            "降低"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "在线学习算法在非独立同分布数据上完全消除了准确率下降的问题。",
+      "draft_line": 4,
+      "status": "possibly_overstated",
+      "status_label": "相关，但表述可能过强",
+      "summary": "找到相关证据，但主张含绝对化措辞，而证据使用了程度、可能性或限定性表述。",
+      "topic_coverage": 0.5882,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": true,
+      "missing_terms": [
+        "上完",
+        "全消",
+        "完全",
+        "消除",
+        "率下",
+        "问题"
+      ],
+      "evidence": [
+        {
+          "source": "学习笔记.md",
+          "page": null,
+          "segment": 2,
+          "quote": "然而在非独立同分布数据上,在线学习算法的准确率可能下降。",
+          "topic_coverage": 0.5882,
+          "matched_terms": [
+            "下降",
+            "准确",
+            "分布",
+            "同分",
+            "布数",
+            "据上",
+            "独立",
+            "确率",
+            "立同",
+            "习算"
+          ],
+          "missing_terms": [
+            "上完",
+            "全消",
+            "完全",
+            "消除",
+            "率下",
+            "问题"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": true,
+          "reasons": [
+            "主张含绝对化措辞，证据句含限定/程度措辞"
+          ]
+        },
+        {
+          "source": "学习笔记.md",
+          "page": null,
+          "segment": 1,
+          "quote": "演示用学习笔记(内部材料) 在线学习算法可以降低通信开销。",
+          "topic_coverage": 0.1408,
+          "matched_terms": [
+            "习算",
+            "学习",
+            "算法",
+            "线学"
+          ],
+          "missing_terms": [
+            "上完",
+            "全消",
+            "完全",
+            "消除",
+            "率下",
+            "问题",
+            "下降",
+            "准确"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": true,
+          "reasons": [
+            "主张含绝对化措辞，证据句含限定/程度措辞"
+          ]
+        },
+        {
+          "source": "学习笔记.md",
+          "page": null,
+          "segment": 3,
+          "quote": "联邦平均通过多轮本地训练与参数聚合,避免原始数据被直接共享。",
+          "topic_coverage": 0.0352,
+          "matched_terms": [
+            "数据"
+          ],
+          "missing_terms": [
+            "上完",
+            "全消",
+            "完全",
+            "消除",
+            "率下",
+            "问题",
+            "下降",
+            "准确"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "以主题词重合为主，未触发规则化反证线索"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "在线学习算法不能防止非独立同分布数据上的准确率下降。",
+      "draft_line": 5,
+      "status": "possibly_conflicting",
+      "status_label": "可能冲突",
+      "summary": "找到高度相关表述，但否认/否定倾向不同。请回原文核对否定范围或比较方向。",
+      "topic_coverage": 0.8108,
+      "claim_has_negation": true,
+      "claim_has_strong_wording": false,
+      "missing_terms": [
+        "率下",
+        "防止"
+      ],
+      "evidence": [
+        {
+          "source": "学习笔记.md",
+          "page": null,
+          "segment": 2,
+          "quote": "然而在非独立同分布数据上,在线学习算法的准确率可能下降。",
+          "topic_coverage": 0.8108,
+          "matched_terms": [
+            "下降",
+            "准确",
+            "分布",
+            "同分",
+            "布数",
+            "据上",
+            "独立",
+            "确率",
+            "立同",
+            "习算"
+          ],
+          "missing_terms": [
+            "率下",
+            "防止"
+          ],
+          "polarity_difference": true,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "主张与证据句的否定线索不同，需确认否定范围"
+          ]
+        },
+        {
+          "source": "学习笔记.md",
+          "page": null,
+          "segment": 1,
+          "quote": "演示用学习笔记(内部材料) 在线学习算法可以降低通信开销。",
+          "topic_coverage": 0.194,
+          "matched_terms": [
+            "习算",
+            "学习",
+            "算法",
+            "线学"
+          ],
+          "missing_terms": [
+            "率下",
+            "防止",
+            "下降",
+            "准确",
+            "分布",
+            "同分",
+            "布数",
+            "据上"
+          ],
+          "polarity_difference": true,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "主张与证据句的否定线索不同，需确认否定范围"
+          ]
+        },
+        {
+          "source": "学习笔记.md",
+          "page": null,
+          "segment": 3,
+          "quote": "联邦平均通过多轮本地训练与参数聚合,避免原始数据被直接共享。",
+          "topic_coverage": 0.0485,
+          "matched_terms": [
+            "数据"
+          ],
+          "missing_terms": [
+            "率下",
+            "防止",
+            "下降",
+            "准确",
+            "分布",
+            "同分",
+            "布数",
+            "据上"
+          ],
+          "polarity_difference": true,
+          "antonym_conflicts": [],
+          "overstated": false,
+          "reasons": [
+            "主张与证据句的否定线索不同，需确认否定范围"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "隐私噪声总是彻底保护梯度信息。",
+      "draft_line": 6,
+      "status": "possibly_overstated",
+      "status_label": "相关，但表述可能过强",
+      "summary": "找到相关证据，但主张含绝对化措辞，而证据使用了程度、可能性或限定性表述。",
+      "topic_coverage": 0.6402,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": true,
+      "missing_terms": [
+        "声总",
+        "底保",
+        "彻底"
+      ],
+      "evidence": [
+        {
+          "source": "学习笔记.md",
+          "page": null,
+          "segment": 4,
+          "quote": "隐私噪声能够在一定程度上保护梯度信息。",
+          "topic_coverage": 0.6402,
+          "matched_terms": [
+            "保护",
+            "信息",
+            "噪声",
+            "度信",
+            "护梯",
+            "梯度",
+            "私噪",
+            "隐私"
+          ],
+          "missing_terms": [
+            "声总",
+            "底保",
+            "彻底"
+          ],
+          "polarity_difference": false,
+          "antonym_conflicts": [],
+          "overstated": true,
+          "reasons": [
+            "主张含绝对化措辞，证据句含限定/程度措辞"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "量子退火可以把通信延迟降低百分之九十。",
+      "draft_line": 7,
+      "status": "insufficient_evidence",
+      "status_label": "证据不足",
+      "summary": "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+      "topic_coverage": 0.1178,
+      "claim_has_negation": false,
+      "claim_has_strong_wording": false,
+      "missing_terms": [
+        "九十",
+        "低百",
+        "信延",
+        "子退",
+        "延迟",
+        "火可",
+        "百分",
+        "迟降"
+      ],
+      "evidence": []
+    }
+  ],
+  "limitations": [
+    "本报告是离线关键词与启发式线索基线，不是事实裁决，也不能证明主张为真。",
+    "中文按字符二元组、英文按词干匹配；同义改写、跨语言主张和需要多句推理的结论容易漏召回。",
+    "否定词与反义词表是高精度启发式，会受否定范围、转折和上下文影响，必须回原文核对。",
+    "检索范围仅限提供的本地文件；证据不足不等于主张错误。"
+  ]
+}
