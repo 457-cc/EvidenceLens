@@ -21,6 +21,26 @@
 - [最新安装包 EvidenceLens-v0.10.0.zip](release/EvidenceLens-v0.10.0.zip)
 - [安装速查](INSTALL.md) · [评测与边界记录](docs/EVALUATION.md)
 
+## 效果预览
+
+### 工作流程一张图
+
+![EvidenceLens 工作流程：输入草稿与论文 → 本地规则引擎 → 证据报告；可选联网补引用、模型语义复核、举例建议、写作模板与 PPTX](docs/images/workflow.png)
+
+### 实际生成的可编辑演示 PPT（节选）
+
+下面的图片是把项目介绍大纲用 `evidence_lens_export_pptx` 生成 `.pptx` 后渲染出来的真实页面，不是设计稿：
+
+| 封面 | 五种能力与边界 |
+|---|---|
+| ![封面](docs/images/demo-slide-01-cover.png) | ![五种能力与边界](docs/images/demo-slide-04-capabilities.png) |
+
+| 真实运行过的例子 | 下一步与边界 |
+|---|---|
+| ![真实运行过的例子](docs/images/demo-slide-07-examples.png) | ![下一步](docs/images/demo-slide-10-next-steps.png) |
+
+完整 10 页演示文件：[release/EvidenceLens-v0.9-demo.pptx](release/EvidenceLens-v0.9-demo.pptx)。图片由项目自身文档生成脚本和 LibreOffice 渲染得到；工作流程图可用 `python docs/build_workflow_image.py` 重新生成。
+
 ## 1. 为什么做它
 
 读论文时很容易写下这样的笔记：
