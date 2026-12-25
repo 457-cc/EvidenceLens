@@ -1,0 +1,1343 @@
+{
+    "schema_version":  "0.1",
+    "engine":  "evidence-lens-offline-baseline",
+    "generated_at":  "2026-12-23T15:27:29+00:00",
+    "draft":  "待核验主张_正文全量.md",
+    "thresholds":  {
+                       "strong_coverage":  0.68,
+                       "partial_coverage":  0.38,
+                       "conflict_coverage":  0.55,
+                       "overstated_coverage":  0.45
+                   },
+    "top_k":  3,
+    "sources":  [
+                    {
+                        "path":  "cnki_cao2018_full.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  4,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "cnki_li2022.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  4,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "cnki_zhao2019.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  3,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "cqu_zheng2016_article.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  148,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "dong2023_cssn.pdf",
+                        "format":  "pdf",
+                        "pages":  5,
+                        "segments":  145,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "gansu_fraud_students_2026.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  23,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "gov_cnsc_first_meeting_2014.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  11,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "gov_national_security_law_2015.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  105,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "gzpolice刷单案例_2026.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  25,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "jiangsu_fire_corridor_2025.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  3,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "jiangsu_fire_dorm_hazards_2023.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  28,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "moe_guideline_2020.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  3,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "moe_guideline_2020_attachment.txt",
+                        "format":  "txt",
+                        "pages":  null,
+                        "segments":  552,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "shandong_peer_safety_2025.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  58,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "uir_liu2019.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  68,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    },
+                    {
+                        "path":  "xz_wangluo_secret_photo_2026.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  28,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  true
+                    }
+                ],
+    "summary":  {
+                    "total_claims":  36,
+                    "segments":  1208,
+                    "statuses":  {
+                                     "likely_supported":  1,
+                                     "partially_supported":  2,
+                                     "insufficient_evidence":  33,
+                                     "possibly_conflicting":  0,
+                                     "possibly_overstated":  0
+                                 }
+                },
+    "claims":  [
+                   {
+                       "id":  "C1",
+                       "text":  "摘 要:国家安全不只存在于宏大叙事之中,它与大学生的宿舍插座、手机屏幕紧密相连。",
+                       "draft_line":  7,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2175,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "叙事",
+                                             "只存",
+                                             "大叙",
+                                             "宏大",
+                                             "幕紧",
+                                             "机屏",
+                                             "舍插",
+                                             "宿舍"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C2",
+                       "text":  "本文以总体国家安全观为坐标,把安全教育目标拆为知识、能力、意识三层,结合宿舍用电、网络诈骗、社交平台发布三类风险与个人亲历,分析“知易行难”的成因,并提出认知重构、行为清单、朋辈传播、校园共治四条路径。",
+                       "draft_line":  9,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1188,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "三层",
+                                             "三类",
+                                             "亲历",
+                                             "人亲",
+                                             "出认",
+                                             "台发",
+                                             "合宿",
+                                             "园共"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C3",
+                       "text":  "2014年总体国家安全观首次提出,2015年施行的《国家安全法》将4月15日定为全民国家安全教育日,2020年教育部印发《大中小学国家安全教育指导纲要》[6]。",
+                       "draft_line":  13,
+                       "status":  "partially_supported",
+                       "status_label":  "部分相关，需核对",
+                       "summary":  "找到相关证据，但仍有重要关键词缺失或表述不完全一致，建议人工核对上下文。",
+                       "topic_coverage":  0.4216,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "年总",
+                                             "年教",
+                                             "年施",
+                                             "日定",
+                                             "观首",
+                                             "部印",
+                                             "次提",
+                                             "施行"
+                                         ],
+                       "evidence":  [
+                                        {
+                                            "source":  "moe_guideline_2020.html",
+                                            "page":  null,
+                                            "segment":  1,
+                                            "quote":  "教育部关于印发《大中小学国家安全教育指导纲要》的通知_国务院部门文件_中国政府网首页 | 简 | 繁 | EN | 登录个人中心退出 | 邮箱 | 无障碍 EN https://www.gov.cn/ 首页 \u003e 政策 \u003e 国务院政策文件库 \u003e 国务院部门文件字号:默认大超大 | 打印收藏 | 标 题: 教育部关于印发《大中小学国家安全教育指导纲要》的通知发文机关: 教育部发文字号: 教材〔2020〕5号来 源: 教育部网站主题分类: 科技、教育\\教育公文种类: 通知成文日期: 2020年09月28日标 题: 教育部关于印发《大中小学国家安全教育指导纲要》的通知发文机关:教育部发文字号:教材〔2020〕5号来 源:教育部网站主题分类:科技、教育\\教育公文种类:通知成文日期:2020年09月28日教育部关于印发《大中小学国家安全教育指导纲要》的通知教材〔2020〕5号各省、自治区、直辖市教育厅(教委),新疆生产建设兵团教育局,有关部…",
+                                            "topic_coverage":  0.4216,
+                                            "matched_terms":  [
+                                                                  "印发",
+                                                                  "导纲",
+                                                                  "2020",
+                                                                  "育指",
+                                                                  "学国",
+                                                                  "纲要",
+                                                                  "育部",
+                                                                  "提出",
+                                                                  "全法",
+                                                                  "指导"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "年总",
+                                                                  "年教",
+                                                                  "年施",
+                                                                  "日定",
+                                                                  "观首",
+                                                                  "部印",
+                                                                  "次提",
+                                                                  "施行"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        },
+                                        {
+                                            "source":  "moe_guideline_2020.html",
+                                            "page":  null,
+                                            "segment":  2,
+                                            "quote":  "附件:《大中小学国家安全教育指导纲要》 教育部 2020年9月28日教育部关于印发《大中小学国家安全教育指导纲要》的通知教材〔2020〕5号各省、自治区、直辖市教育厅(教委),新疆生产建设兵团教育局,有关部门(单位)教育司(局),部属各高等学校、部省合建各高等学校: 为深入学习贯彻习近平总书记总体国家安全观,落实党中央关于加强大中小学国家安全教育文件精神和《中华人民共和国国家安全法》提出“将国家安全教育纳入国民教育体系”的要求,结合教育系统实际,指导大中小学系统、规范、科学地开展国家安全教育,我部制定了《大中小学国家安全教育指导纲要》,现印发给你们,请认真贯彻落实。",
+                                            "topic_coverage":  0.4216,
+                                            "matched_terms":  [
+                                                                  "印发",
+                                                                  "导纲",
+                                                                  "2020",
+                                                                  "育指",
+                                                                  "学国",
+                                                                  "纲要",
+                                                                  "育部",
+                                                                  "提出",
+                                                                  "全法",
+                                                                  "指导"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "年总",
+                                                                  "年教",
+                                                                  "年施",
+                                                                  "日定",
+                                                                  "观首",
+                                                                  "部印",
+                                                                  "次提",
+                                                                  "施行"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        },
+                                        {
+                                            "source":  "moe_guideline_2020.html",
+                                            "page":  null,
+                                            "segment":  3,
+                                            "quote":  "…权所有:中国政府网 中文域名:中国政府网.政务网站标识码bm01000001 京ICP备05070218号 京公网安备11010202000001号国务院客户端国务院客户端小程序中国政府网微博、微信电脑版客户端小程序微博微信邮箱退出注册登录网站纠错主办单位:国务院办公厅 运行维护单位:中国政府网运行中心版权所有:中国政府网 中文域名:中国政府网.政务网站标识码bm01000001 京ICP备05070218号 京公网安备11010202000001号回到顶部登录注册 × × × 教育部关于印发《大中小学国家安全教育指导纲要》的通知为深入学习贯彻习近平总书记总体国家安全观,落实党中央关于加强大中小学国家安全教育文件精神和《中华人民共和国国家安全法》提出“将国家安全教育纳入国民教育体系”的要求,结合教育系统实际,指导大中小学系统、规范、科学地开展国家安全教育,我部制定了《大中小学国家安全教育指导纲要》,现印发给你们,请认真贯彻落实。",
+                                            "topic_coverage":  0.4216,
+                                            "matched_terms":  [
+                                                                  "印发",
+                                                                  "导纲",
+                                                                  "2020",
+                                                                  "育指",
+                                                                  "学国",
+                                                                  "纲要",
+                                                                  "育部",
+                                                                  "提出",
+                                                                  "全法",
+                                                                  "指导"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "年总",
+                                                                  "年教",
+                                                                  "年施",
+                                                                  "日定",
+                                                                  "观首",
+                                                                  "部印",
+                                                                  "次提",
+                                                                  "施行"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        }
+                                    ]
+                   },
+                   {
+                       "id":  "C4",
+                       "text":  "制度框架日趋完整,但供给不等于自觉:不少大学生对国家安全的理解仍局限于军事、国土等领域,甚至认为“那是国家和军队的事”[1][3]。",
+                       "draft_line":  15,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1475,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "仍局",
+                                             "但供",
+                                             "少大",
+                                             "度框",
+                                             "架日",
+                                             "至认",
+                                             "解仍",
+                                             "趋完"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C5",
+                       "text":  "难点不在“听说过”,而在“用得上”。",
+                       "draft_line":  17,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2258,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "听说",
+                                             "得上",
+                                             "用得"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C6",
+                       "text":  "本文认为,大学生应完成从“旁观者”到“守护者”的转换:国家安全不是需要仰望的命题,而是可以拆解为日常动作的责任。",
+                       "draft_line":  19,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1396,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "仰望",
+                                             "动作",
+                                             "命题",
+                                             "常动",
+                                             "应完",
+                                             "护者",
+                                             "文认",
+                                             "旁观"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C7",
+                       "text":  "总体国家安全观以人民安全为宗旨、以政治安全为根本、以经济安全为基础、以军事、科技、文化、社会安全为保障、以促进国际安全为依托。",
+                       "draft_line":  23,
+                       "status":  "likely_supported",
+                       "status_label":  "较可能支持",
+                       "summary":  "找到关键词覆盖较高的证据句，且未触发明显否定/反义/过强措辞线索；仍需回原文确认语义。",
+                       "topic_coverage":  1.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+                                        {
+                                            "source":  "moe_guideline_2020_attachment.txt",
+                                            "page":  null,
+                                            "segment":  111,
+                                            "quote":  "总体国家安全观总论;总体国家安全观内涵;各领域安全相互关联、相互支撑,是有机整体;五大要素:以人民安全为宗旨,以政治安全为根本,以经济安全为基础,以军事、科技、文化、社会安全为保障,以促进国际安全为依托 五对关系:既重视发展问题,又重视安全问题;既重视外部安全,又重视内部安全;既重视国土安全,又重视国民安全;既重视传统安全,又重视非传统安全;既重视自身安全,又重视共同安全;初中;思政;历史、语文、地理、科学、信息科技、信息技术。",
+                                            "topic_coverage":  1.0,
+                                            "matched_terms":  [
+                                                                  "进国",
+                                                                  "依托",
+                                                                  "际安",
+                                                                  "宗旨",
+                                                                  "促进",
+                                                                  "根本",
+                                                                  "民安",
+                                                                  "治安",
+                                                                  "济安",
+                                                                  "政治"
+                                                              ],
+                                            "missing_terms":  [
+
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        },
+                                        {
+                                            "source":  "gov_cnsc_first_meeting_2014.html",
+                                            "page":  null,
+                                            "segment":  7,
+                                            "quote":  "习近平指出,当前我国国家安全内涵和外延比历史上任何时候都要丰富,时空领域比历史上任何时候都要宽广,内外因素比历史上任何时候都要复杂,必须坚持总体国家安全观,以人民安全为宗旨,以政治安全为根本,以经济安全为基础,以军事、文化、社会安全为保障,以促进国际安全为依托,走出一条中国特色国家安全道路。",
+                                            "topic_coverage":  0.968,
+                                            "matched_terms":  [
+                                                                  "进国",
+                                                                  "依托",
+                                                                  "际安",
+                                                                  "宗旨",
+                                                                  "促进",
+                                                                  "根本",
+                                                                  "民安",
+                                                                  "治安",
+                                                                  "济安",
+                                                                  "政治"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "科技"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        },
+                                        {
+                                            "source":  "gov_national_security_law_2015.html",
+                                            "page":  null,
+                                            "segment":  4,
+                                            "quote":  "第三条 国家安全工作应当坚持总体国家安全观,以人民安全为宗旨,以政治安全为根本,以经济安全为基础,以军事、文化、社会安全为保障,以促进国际安全为依托,维护各领域国家安全,构建国家安全体系,走中国特色国家安全道路。",
+                                            "topic_coverage":  0.968,
+                                            "matched_terms":  [
+                                                                  "进国",
+                                                                  "依托",
+                                                                  "际安",
+                                                                  "宗旨",
+                                                                  "促进",
+                                                                  "根本",
+                                                                  "民安",
+                                                                  "治安",
+                                                                  "济安",
+                                                                  "政治"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "科技"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        }
+                                    ]
+                   },
+                   {
+                       "id":  "C8",
+                       "text":  "《国家安全法》第二条将其细化为政治、国土、军事、经济、文化、社会、科技、信息、生态、资源、核等十一个领域。",
+                       "draft_line":  25,
+                       "status":  "partially_supported",
+                       "status_label":  "部分相关，需核对",
+                       "summary":  "找到相关证据，但仍有重要关键词缺失或表述不完全一致，建议人工核对上下文。",
+                       "topic_coverage":  0.6185,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "细化",
+                                             "二条",
+                                             "十一",
+                                             "第二",
+                                             "全法"
+                                         ],
+                       "evidence":  [
+                                        {
+                                            "source":  "moe_guideline_2020_attachment.txt",
+                                            "page":  null,
+                                            "segment":  110,
+                                            "quote":  "总体国家安全观总论;总体国家安全观内涵;总体国家安全观是习近平新时代中国特色社会主义思想的重要组成部分;国家安全内涵十分丰富,涵盖领域广泛;涉及政治安全、国土安全、军事安全、经济安全、文化安全、社会安全、科技安全、网络安全、生态安全、资源安全、核安全、海外利益安全等领域,以及新型领域安全(深海、极地、太空、生物等);小学;思政;历史、语文、地理、科学、信息科技、信息技术。",
+                                            "topic_coverage":  0.6185,
+                                            "matched_terms":  [
+                                                                  "国土",
+                                                                  "政治",
+                                                                  "生态",
+                                                                  "文化",
+                                                                  "军事",
+                                                                  "经济",
+                                                                  "资源",
+                                                                  "领域",
+                                                                  "科技",
+                                                                  "社会"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "细化",
+                                                                  "二条",
+                                                                  "十一",
+                                                                  "第二",
+                                                                  "全法"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        },
+                                        {
+                                            "source":  "gov_cnsc_first_meeting_2014.html",
+                                            "page":  null,
+                                            "segment":  8,
+                                            "quote":  "贯彻落实总体国家安全观,必须既重视外部安全,又重视内部安全,对内求发展、求变革、求稳定、建设平安中国,对外求和平、求合作、求共赢、建设和谐世界;既重视国土安全,又重视国民安全,坚持以民为本、以人为本,坚持国家安全一切为了人民、一切依靠人民,真正夯实国家安全的群众基础;既重视传统安全,又重视非传统安全,构建集政治安全、国土安全、军事安全、经济安全、文化安全、社会安全、科技安全、信息安全、生态安全、资源安全、核安全等于一体的国家安全体系;既重视发展问题,又重视安全问题,发展是安全的基础,安全是发展的条件,富国才能强兵,强兵才能卫国;既重视自身安全,又重视共同安全,打造命运共同体,推动各方朝着互利互惠、共同安全的目标相向而行。",
+                                            "topic_coverage":  0.5719,
+                                            "matched_terms":  [
+                                                                  "国土",
+                                                                  "政治",
+                                                                  "生态",
+                                                                  "文化",
+                                                                  "军事",
+                                                                  "经济",
+                                                                  "资源",
+                                                                  "科技",
+                                                                  "社会",
+                                                                  "信息"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "细化",
+                                                                  "二条",
+                                                                  "十一",
+                                                                  "第二",
+                                                                  "全法",
+                                                                  "领域"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        },
+                                        {
+                                            "source":  "moe_guideline_2020_attachment.txt",
+                                            "page":  null,
+                                            "segment":  22,
+                                            "quote":  "主要包括:政治安全、国土安全、军事安全、经济安全、文化安全、社会安全、科技安全、网络安全、生态安全、资源安全、核安全、海外利益安全以及太空、深海、极地、生物等不断拓展的新型领域安全。",
+                                            "topic_coverage":  0.5236,
+                                            "matched_terms":  [
+                                                                  "国土",
+                                                                  "政治",
+                                                                  "生态",
+                                                                  "文化",
+                                                                  "军事",
+                                                                  "经济",
+                                                                  "资源",
+                                                                  "领域",
+                                                                  "科技",
+                                                                  "社会"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "细化",
+                                                                  "二条",
+                                                                  "十一",
+                                                                  "第二",
+                                                                  "全法",
+                                                                  "信息",
+                                                                  "家安",
+                                                                  "国家"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        }
+                                    ]
+                   },
+                   {
+                       "id":  "C9",
+                       "text":  "关键在“总体”:各领域相互传导、彼此放大,一次网络攻击可同时冲击经济与社会,故安全教育不能停留于背诵清单,而应建立“牵一发而动全身”的关联思维[2]。",
+                       "draft_line":  27,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1281,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "互传",
+                                             "全身",
+                                             "击可",
+                                             "击经",
+                                             "动全",
+                                             "可同",
+                                             "域相",
+                                             "放大"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C10",
+                       "text":  "安全素养至少三层:知识层,知道风险在哪里;能力层,遇险时知道向谁报告、如何处置;意识层,无人监督时仍主动防范并提醒他人。",
+                       "draft_line":  31,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.108,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "三层",
+                                             "人监",
+                                             "仍主",
+                                             "何处",
+                                             "养至",
+                                             "力层",
+                                             "哪里",
+                                             "少三"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C11",
+                       "text":  "三者彼此支撑:知识不足导致误判,能力不足使小事故拖成大事故[4]。",
+                       "draft_line":  33,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0928,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "三者",
+                                             "使小",
+                                             "小事",
+                                             "拖成",
+                                             "故拖",
+                                             "者彼",
+                                             "致误",
+                                             "误判"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C12",
+                       "text":  "高校常在前两层用力多、第三层着力少,这正是“考试高分、遇事踩坑”的症结。",
+                       "draft_line":  35,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0557,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "三层",
+                                             "两层",
+                                             "事踩",
+                                             "前两",
+                                             "力多",
+                                             "力少",
+                                             "层用",
+                                             "校常"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C13",
+                       "text":  "违规使用大功率电器、串联插线板、充电器长时间空载、楼道堆放杂物,是高校火灾隐患最常见的来源。",
+                       "draft_line":  39,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2564,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "器长",
+                                             "患最",
+                                             "放杂",
+                                             "最常",
+                                             "校火",
+                                             "灾隐",
+                                             "空载",
+                                             "联插"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C14",
+                       "text":  "这类风险的特点是“熟悉”——正因为天天见到,才容易被默认为“不会出事”。",
+                       "draft_line":  41,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0839,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "出事",
+                                             "天天",
+                                             "天见",
+                                             "才容",
+                                             "正因",
+                                             "类风",
+                                             "见到",
+                                             "熟悉"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C15",
+                       "text":  "刷单返利、冒充客服、虚假兼职等话术不断更新,共同结构是先以小利建立信任,再以“缴纳保证金”诱导转账。",
+                       "draft_line":  45,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1334,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+                                             "假兼",
+                                             "充客",
+                                             "利建",
+                                             "同结",
+                                             "导转",
+                                             "断更",
+                                             "纳保",
+                                             "冒充"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C16",
+                       "text":  "带定位的军训照片、涉密场所的随手拍,则构成另一种“无意识泄密”[5]。",
+                       "draft_line":  47,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1559,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "则构",
+                                             "密场",
+                                             "带定",
+                                             "成另",
+                                             "训照",
+                                             "识泄",
+                                             "军训",
+                                             "一种"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C17",
+                       "text":  "这类风险低门槛、强诱导,仅靠“提高警惕”难以应对。",
+                       "draft_line":  49,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1337,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "仅靠",
+                                             "低门",
+                                             "强诱",
+                                             "类风",
+                                             "门槛",
+                                             "险低",
+                                             "高警",
+                                             "诱导"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C18",
+                       "text":  "高考结束后的暑假,我在兼职群里看到“手机操作、日结两百”。",
+                       "draft_line":  53,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1015,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "两百",
+                                             "日结",
+                                             "机操",
+                                             "束后",
+                                             "结两",
+                                             "结束",
+                                             "群里",
+                                             "考结"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C19",
+                       "text":  "对方先让我做两单小额任务并如约返现,第三单却要求先垫付八百元“激活账户”。",
+                       "draft_line":  55,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.079,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "三单",
+                                             "两单",
+                                             "付八",
+                                             "做两",
+                                             "先垫",
+                                             "先让",
+                                             "八百",
+                                             "单却"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C20",
+                       "text":  "转账前我在班级群问了一句,朋友提醒这正是刷单套路,我才停手。",
+                       "draft_line":  57,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1477,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "停手",
+                                             "单套",
+                                             "友提",
+                                             "我才",
+                                             "才停",
+                                             "级群",
+                                             "群问",
+                                             "账前"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C21",
+                       "text":  "真正管用的不是讲座上的道理,而是“凡垫付必可疑”这条能立刻执行的规则。",
+                       "draft_line":  59,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0571,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "付必",
+                                             "凡垫",
+                                             "刻执",
+                                             "必可",
+                                             "条能",
+                                             "正管",
+                                             "立刻",
+                                             "管用"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C22",
+                       "text":  "高中,宿舍因同时使用电吹风与电热水壶跳闸,宿管发现插线板串联了两个,线缆已经发烫。",
+                       "draft_line":  63,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2263,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "发烫",
+                                             "吹风",
+                                             "因同",
+                                             "壶跳",
+                                             "宿管",
+                                             "时使",
+                                             "水壶",
+                                             "热水"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C23",
+                       "text":  "当时我们只觉得“以前也这样用”,事后才明白,所谓“没事”只是概率还没轮到我们。",
+                       "draft_line":  65,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0543,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "们只",
+                                             "到我",
+                                             "只觉",
+                                             "后才",
+                                             "当时",
+                                             "才明",
+                                             "时我",
+                                             "明白"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C24",
+                       "text":  "把课堂内容与自身轨迹对照:宿舍、实验室、食堂、通勤路线、常用App,逐项标注风险点与处置方式,形成自己的风险地图。",
+                       "draft_line":  69,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0843,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "勤路",
+                                             "堂内",
+                                             "常用",
+                                             "成自",
+                                             "标注",
+                                             "注风",
+                                             "身轨",
+                                             "轨迹"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C25",
+                       "text":  "地图越具体,知识越不容易在关键时刻“掉线”。",
+                       "draft_line":  71,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1941,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "图越",
+                                             "掉线",
+                                             "识越",
+                                             "越具",
+                                             "键时",
+                                             "时刻",
+                                             "容易",
+                                             "地图"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C26",
+                       "text":  "可执行的动作比抽象的态度可靠。",
+                       "draft_line":  75,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1926,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "作比",
+                                             "动作",
+                                             "可执",
+                                             "度可",
+                                             "比抽",
+                                             "抽象",
+                                             "执行"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C27",
+                       "text":  "可固定四条检查:查电,离寝断电、不串联插线板;查链接,不点陌生链接;查权限,定期清理App的位置与通讯录;查信息,发布前确认画面中是否含证件号、门牌、坐标。",
+                       "draft_line":  77,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0753,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "件号",
+                                             "前确",
+                                             "可固",
+                                             "含证",
+                                             "定四",
+                                             "寝断",
+                                             "布前",
+                                             "期清"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C28",
+                       "text":  "清单每天不到一分钟,却覆盖多数高频风险。",
+                       "draft_line":  79,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1703,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "一分",
+                                             "单每",
+                                             "却覆",
+                                             "数高",
+                                             "清单",
+                                             "盖多",
+                                             "频风",
+                                             "到一"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C29",
+                       "text":  "大学生既是教育对象,也是最有穿透力的传播者。",
+                       "draft_line":  83,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2164,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "播者",
+                                             "最有",
+                                             "有穿",
+                                             "生既",
+                                             "穿透",
+                                             "透力"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C30",
+                       "text":  "把反诈案例讲给室友、在班级群转发官方预警,效果往往好于一次集中宣讲——朋辈的语言更接近日常,提醒也更易被接受。",
+                       "draft_line":  85,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1215,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "发官",
+                                             "室友",
+                                             "往好",
+                                             "往往",
+                                             "接近",
+                                             "方预",
+                                             "更接",
+                                             "更易"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C31",
+                       "text":  "安全素养的最高形态是把个人防范扩展为公共参与。",
+                       "draft_line":  89,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2106,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "人防",
+                                             "共参",
+                                             "范扩",
+                                             "高形",
+                                             "扩展",
+                                             "最高",
+                                             "形态",
+                                             "防范"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C32",
+                       "text":  "发现消防通道被占、设备异常,及时通过辅导员、保卫处或校园平台上报;参加消防演练,掌握灭火器使用与疏散路线。",
+                       "draft_line":  91,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1246,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "加消",
+                                             "参加",
+                                             "园平",
+                                             "备异",
+                                             "导员",
+                                             "握灭",
+                                             "散路",
+                                             "现消"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C33",
+                       "text":  "一次上报,可能避免一群人的一场事故。",
+                       "draft_line":  93,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1434,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "免一",
+                                             "场事",
+                                             "群人",
+                                             "能避",
+                                             "一场",
+                                             "次上",
+                                             "一群",
+                                             "避免"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C34",
+                       "text":  "国家安全不是需要背诵的标准答案,而是需要练习的能力。",
+                       "draft_line":  97,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1944,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "准答",
+                                             "答案",
+                                             "练习",
+                                             "背诵",
+                                             "要练",
+                                             "要背",
+                                             "标准"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C35",
+                       "text":  "总体国家安全观把安全边界从国境线延伸到每个人的屏幕,也把责任从专门机关分担到普通公民。",
+                       "draft_line":  99,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1623,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "伸到",
+                                             "全边",
+                                             "关分",
+                                             "分担",
+                                             "到普",
+                                             "到每",
+                                             "国境",
+                                             "境线"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C36",
+                       "text":  "关掉一个插线板、核实一次转账、删掉一条带定位的动态,就是国家安全在微观层面的实现。",
+                       "draft_line":  101,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1413,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "关掉",
+                                             "删掉",
+                                             "实一",
+                                             "带定",
+                                             "微观",
+                                             "掉一",
+                                             "条带",
+                                             "次转"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   }
+               ],
+    "limitations":  [
+                        "本报告是离线关键词与启发式线索基线，不是事实裁决，也不能证明主张为真。",
+                        "中文按字符二元组、英文按词干匹配；同义改写、跨语言主张和需要多句推理的结论容易漏召回。",
+                        "否定词与反义词表是高精度启发式，会受否定范围、转折和上下文影响，必须回原文核对。",
+                        "检索范围仅限提供的本地文件；证据不足不等于主张错误。"
+                    ]
+}

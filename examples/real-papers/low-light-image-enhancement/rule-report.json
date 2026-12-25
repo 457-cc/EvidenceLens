@@ -1,0 +1,2224 @@
+{
+    "schema_version":  "0.1",
+    "engine":  "evidence-lens-offline-baseline",
+    "generated_at":  "2026-12-20T16:30:09+00:00",
+    "draft":  "待核验主张_论文正文全量.md",
+    "thresholds":  {
+                       "strong_coverage":  0.68,
+                       "partial_coverage":  0.38,
+                       "conflict_coverage":  0.55,
+                       "overstated_coverage":  0.45
+                   },
+    "top_k":  3,
+    "sources":  [
+                    {
+                        "path":  "lime_guo2017_arxiv1605.05034.pdf",
+                        "format":  "pdf",
+                        "pages":  7,
+                        "segments":  160,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  false
+                    },
+                    {
+                        "path":  "lowlight_dl_review_2505.05759.pdf",
+                        "format":  "pdf",
+                        "pages":  46,
+                        "segments":  1054,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  false
+                    },
+                    {
+                        "path":  "lowlight_survey_2212.10772.pdf",
+                        "format":  "pdf",
+                        "pages":  21,
+                        "segments":  936,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  false
+                    },
+                    {
+                        "path":  "scikit_image_data_api.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  226,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  false
+                    },
+                    {
+                        "path":  "scikit_image_exposure_api.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  82,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  false
+                    },
+                    {
+                        "path":  "scikit_image_plot_equalize.html",
+                        "format":  "html",
+                        "pages":  null,
+                        "segments":  8,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  false
+                    },
+                    {
+                        "path":  "ssim_wang2004.pdf",
+                        "format":  "pdf",
+                        "pages":  14,
+                        "segments":  528,
+                        "warnings":  [
+
+                                     ],
+                        "cache_hit":  false
+                    }
+                ],
+    "summary":  {
+                    "total_claims":  94,
+                    "segments":  2994,
+                    "statuses":  {
+                                     "likely_supported":  0,
+                                     "partially_supported":  2,
+                                     "insufficient_evidence":  92,
+                                     "possibly_conflicting":  0,
+                                     "possibly_overstated":  0
+                                 }
+                },
+    "claims":  [
+                   {
+                       "id":  "C1",
+                       "text":  "摘 要:针对低照度图像整体偏暗、暗区细节被压缩且空间照度分布不均匀的问题,提出一种自适应伽马校正与纹理自适应裁剪阈值相结合的低照度图像增强方法。",
+                       "draft_line":  7,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C2",
+                       "text":  "该方法首先统计图像全局灰度均值,据此解析计算伽马指数,将平均亮度归一至中间灰度,使全局亮度校正无需人工设定参数;随后将图像划分为8×8子块,逐块统计直方图与灰度标准差,并以块内标准差为依据自适应确定限制对比度自适应直方图均衡化(CLAHE)的裁剪阈值:纹理丰富的块放宽阈值以增强细节,平坦块收紧阈值以抑制噪声放大;最后对相邻块的映射函数进行双线性插值融合,消除块状效应。",
+                       "draft_line":  9,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0071,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+                                             "一至",
+                                             "丰富",
+                                             "亮度",
+                                             "人工",
+                                             "伽马",
+                                             "使全",
+                                             "依据",
+                                             "值融"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C3",
+                       "text":  "在3幅标准灰度图像构造的非均匀低照度输入上,将所提方法与全局直方图均衡化(HE)及固定阈值CLAHE进行对比。",
+                       "draft_line":  11,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0269,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "低照",
+                                             "像构",
+                                             "入上",
+                                             "全局",
+                                             "准灰",
+                                             "匀低",
+                                             "固定",
+                                             "图像"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C4",
+                       "text":  "结果表明:所提方法的平均峰值信噪比为18.24 dB,较HE与CLAHE分别提高2.26 dB和4.24 dB;平均结构相似度为0.740,为三种方法中最高;信息熵为7.39 bit,较HE提高0.68 bit;暗区平均灰度由输入的17.5提升至60.0,较HE与CLAHE分别提高15.6和28.0个灰度级;平均梯度为17.41,较HE低4.8%,但HE的梯度增益中包含大量噪声放大成分。",
+                       "draft_line":  13,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0152,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "0.68",
+                                             "15.6",
+                                             "17.41",
+                                             "17.5",
+                                             "18.24",
+                                             "2.26",
+                                             "4.24",
+                                             "4.8%"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C5",
+                       "text":  "所提方法在保持结构保真度的同时明显改善了暗区可见性,计算复杂度为O(N),512×512图像单帧耗时约11.8 ms。",
+                       "draft_line":  15,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0311,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "保持",
+                                             "保真",
+                                             "像单",
+                                             "区可",
+                                             "单帧",
+                                             "可见",
+                                             "同时",
+                                             "图像"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C6",
+                       "text":  "【Abstract】 A low-illumination image enhancement method combining adaptive gamma correction with a texture-adaptive clip limit is proposed for images that are globally dark, whose shadow details are compressed and whose illumination is spatially non-uniform.",
+                       "draft_line":  19,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2326,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "globally",
+                                             "shadow",
+                                             "clip",
+                                             "whose",
+                                             "abstract",
+                                             "spatially",
+                                             "combin",
+                                             "compress"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C7",
+                       "text":  "The gamma exponent is derived analytically from the global mean gray level, so that the mean brightness is normalized to the middle gray without manual parameter tuning.",
+                       "draft_line":  21,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2483,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "analytically",
+                                             "middle",
+                                             "deriv",
+                                             "manual",
+                                             "tun",
+                                             "exponent",
+                                             "brightness",
+                                             "global"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C8",
+                       "text":  "The corrected image is then divided into 8×8 tiles; the clip limit of contrast limited adaptive histogram equalization (CLAHE) is determined tile by tile from the intra-tile standard deviation, being relaxed in textured tiles to preserve detail and tightened in flat tiles to suppress noise amplification.",
+                       "draft_line":  23,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2655,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "relax",
+                                             "textur",
+                                             "tighten",
+                                             "intra",
+                                             "flat",
+                                             "tile",
+                                             "determin",
+                                             "suppress"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C9",
+                       "text":  "The mapping functions of adjacent tiles are finally fused by bilinear interpolation to remove blocking artifacts.",
+                       "draft_line":  25,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2529,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "bilinear",
+                                             "adjacent",
+                                             "fus",
+                                             "remove",
+                                             "tile",
+                                             "finally",
+                                             "artifact",
+                                             "mapp"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C10",
+                       "text":  "Experiments on three standard gray-scale images degraded by a reproducible non-uniform low-illumination model show that the proposed method achieves an average peak signal-to-noise ratio of 18.24 dB, which is 2.26 dB and 4.24 dB higher than that of global histogram equalization (HE) and fixed-limit CLAHE, respectively, together with the highest average structural similarity of 0.740.",
+                       "draft_line":  27,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2321,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "18.24",
+                                             "2.26",
+                                             "4.24",
+                                             "reproducible",
+                                             "0.740",
+                                             "together",
+                                             "average",
+                                             "clahe"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C11",
+                       "text":  "The average entropy reaches 7.39 bit, 0.68 bit above HE, and the mean gray level of the shadow region rises from 17.5 to 60.0, i.e. 15.6 and 28.0 gray levels higher than HE and CLAHE.",
+                       "draft_line":  29,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1765,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "0.68",
+                                             "15.6",
+                                             "17.5",
+                                             "60.0",
+                                             "7.39",
+                                             "reache",
+                                             "rise",
+                                             "28.0"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C12",
+                       "text":  "The mean gradient is 4.8% lower than that of HE, whose gradient gain is however dominated by amplified noise.",
+                       "draft_line":  31,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.2006,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "4.8%",
+                                             "dominat",
+                                             "whose",
+                                             "lower",
+                                             "gradient",
+                                             "gain",
+                                             "mean"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C13",
+                       "text":  "The computational complexity is O(N) and a 512×512 frame is processed in about 11.8 ms.",
+                       "draft_line":  33,
+                       "status":  "partially_supported",
+                       "status_label":  "部分相关，需核对",
+                       "summary":  "找到相关证据，但仍有重要关键词缺失或表述不完全一致，建议人工核对上下文。",
+                       "topic_coverage":  0.4192,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "11.8",
+                                             "frame",
+                                             "512"
+                                         ],
+                       "evidence":  [
+                                        {
+                                            "source":  "lowlight_dl_review_2505.05759.pdf",
+                                            "page":  16,
+                                            "segment":  235,
+                                            "quote":  "Finally, techniques that rely on intermediate domains or latent space transitions require complex data analysis and modeling, both of which increase the computational cost and complexity of data processing.",
+                                            "topic_coverage":  0.4192,
+                                            "matched_terms":  [
+                                                                  "complexity",
+                                                                  "computational",
+                                                                  "process"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "11.8",
+                                                                  "frame",
+                                                                  "512"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        },
+                                        {
+                                            "source":  "lowlight_dl_review_2505.05759.pdf",
+                                            "page":  18,
+                                            "segment":  284,
+                                            "quote":  "Additionally, while parallel multibranch structures improve efficiency by processing scales simultaneously, they also introduce higher computational complexity a nd resource demands.",
+                                            "topic_coverage":  0.4192,
+                                            "matched_terms":  [
+                                                                  "complexity",
+                                                                  "computational",
+                                                                  "process"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "11.8",
+                                                                  "frame",
+                                                                  "512"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        },
+                                        {
+                                            "source":  "lowlight_dl_review_2505.05759.pdf",
+                                            "page":  5,
+                                            "segment":  66,
+                                            "quote":  "This technique reduces computational complexity and ensures that only task- relevant features undergo enhancement, improving efficiency.",
+                                            "topic_coverage":  0.3167,
+                                            "matched_terms":  [
+                                                                  "complexity",
+                                                                  "computational"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "11.8",
+                                                                  "frame",
+                                                                  "512",
+                                                                  "process"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        }
+                                    ]
+                   },
+                   {
+                       "id":  "C14",
+                       "text":  "低照度成像广泛存在于视频监控、夜间辅助驾驶、医学内窥、水下与遥感探测等场景[1-2]。",
+                       "draft_line":  37,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C15",
+                       "text":  "受曝光时间、光圈与现场照度的共同限制,此类图像往往整体灰度偏低,动态范围被压缩在直方图的低端,暗区纹理因量化误差与传感器噪声的双重作用而难以辨识。",
+                       "draft_line":  39,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C16",
+                       "text":  "如何在提升暗区可见性的同时避免噪声放大与亮部过曝,是图像处理课程中讨论最多、也最具工程价值的基础问题之一。",
+                       "draft_line":  41,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C17",
+                       "text":  "现有低照度增强方法大体可分为四类[2]:基于灰度变换的方法(幂律变换、对数变换、直方图均衡化等)、基于Retinex理论的方法[7-8]、基于变换域的方法(小波变换、同态滤波等)以及基于深度学习的方法。",
+                       "draft_line":  43,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0145,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "低照",
+                                             "体可",
+                                             "变换",
+                                             "可分",
+                                             "同态",
+                                             "四类",
+                                             "图均",
+                                             "均衡"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C18",
+                       "text":  "前两类方法计算量小、不依赖训练数据,便于在嵌入式设备与教学实验中复现,但参数往往依靠经验设定;深度学习方法在视觉效果上优势明显,却依赖成对或非成对的训练集,模型的可解释性与跨场景泛化能力仍有争议。",
+                       "draft_line":  45,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C19",
+                       "text":  "对于课程作业与中小规模应用,经典方法的合理改进依然具有现实意义。",
+                       "draft_line":  47,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C20",
+                       "text":  "直方图均衡化(histogram equalization,HE)以累积分布函数作为映射函数,能够在全局意义上最大化输出图像的熵,是应用最广的增强手段[1-2]。",
+                       "draft_line":  49,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0333,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "上最",
+                                             "义上",
+                                             "全局",
+                                             "出图",
+                                             "函数",
+                                             "分布",
+                                             "化输",
+                                             "图像"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C21",
+                       "text":  "但HE仅依据全局统计量进行映射,用于低照度图像时存在三方面缺陷:其一,暗区像素在直方图中占主导地位,映射后暗区被大幅拉伸,噪声随之被同步放大;其二,亮部(如天空、灯光)的灰度级因合并而出现过曝与层次丢失;其三,映射曲线与图像内容的空间分布无关,对照度不均匀的图像,单一曲线无法同时兼顾亮区与暗区。",
+                       "draft_line":  51,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C22",
+                       "text":  "限制对比度自适应直方图均衡化(contrast limited adaptive histogram equalization,CLAHE)[3-5]通过分块统计与直方图裁剪抑制了局部过增强,已成为应用最广泛的改进方案。",
+                       "draft_line":  53,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1096,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "分块",
+                                             "剪抑",
+                                             "图均",
+                                             "图裁",
+                                             "均衡",
+                                             "块统",
+                                             "增强",
+                                             "局部"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C23",
+                       "text":  "然而其中的裁剪阈值通常在全图取统一的经验常数,未能区分纹理区与平坦区,容易出现“平坦区噪声被放大、纹理区增强不足”的矛盾;而且CLAHE本身不改变图像的整体亮度水平,对严重偏暗的输入,各块直方图集中于低灰度端,局部映射退化为近似的线性拉伸,暗区改善有限。",
+                       "draft_line":  55,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0123,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "严重",
+                                             "亮度",
+                                             "低灰",
+                                             "体亮",
+                                             "值通",
+                                             "偏暗",
+                                             "全图",
+                                             "出现"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C24",
+                       "text":  "针对上述问题,提出一种将全局亮度校正与纹理自适应局部增强相结合的低照度图像增强方法。",
+                       "draft_line":  57,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C25",
+                       "text":  "主要工作包括:1)由图像灰度均值解析计算伽马指数,实现无需人工调参的全局亮度归一;2)以子块灰度标准差为度量构造自适应裁剪阈值,使平坦块的裁剪更为严格、纹理块的裁剪适当放宽,在抑制噪声的同时保留细节;3)通过双线性插值融合相邻块的映射函数,消除块状效应。",
+                       "draft_line":  59,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C26",
+                       "text":  "在3幅标准测试图像上的实验表明,所提方法在峰值信噪比、结构相似度、信息熵与暗区平均灰度上均优于全局HE与固定阈值CLAHE。",
+                       "draft_line":  61,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0222,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "上均",
+                                             "似度",
+                                             "信噪",
+                                             "信息",
+                                             "值信",
+                                             "像上",
+                                             "全局",
+                                             "准测"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C27",
+                       "text":  "设图像f(x, y)的灰度级为0L−1(本文L=256),第k级灰度的像素数为nk,图像总像素数为N=MN。",
+                       "draft_line":  63,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0634,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "像总",
+                                             "像素",
+                                             "图像",
+                                             "度级",
+                                             "总像",
+                                             "本文",
+                                             "灰度",
+                                             "素数"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C28",
+                       "text":  "式中:rk为输入灰度级;sk为对应的输出灰度级。",
+                       "draft_line":  65,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C29",
+                       "text":  "映射后输出灰度遍历0L−1,输出直方图近似均匀分布。",
+                       "draft_line":  67,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C30",
+                       "text":  "由式(1)可见,映射曲线只与全局累积直方图有关:当暗区像素占多数时,曲线在暗端的斜率极大,相邻灰度级被强行拉开,原本细微的量化起伏与噪声被一并放大;而当某灰度级的像素数为零时,该级在输出中被“跳过”,造成灰阶合并。",
+                       "draft_line":  69,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C31",
+                       "text":  "对照度分布不均匀的图像,全局曲线的斜率无法随空间位置改变,亮区与暗区之间难以取得平衡。",
+                       "draft_line":  71,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C32",
+                       "text":  "CLAHE将图像划分为若干互不重叠的子块,对每块单独统计直方图h(k),并引入裁剪阈值C限制单个灰度级的计数上限,再将裁掉的像素均匀分配到全部灰度级:",
+                       "draft_line":  73,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0205,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+                                             "上限",
+                                             "像划",
+                                             "像素",
+                                             "入裁",
+                                             "全部",
+                                             "分配",
+                                             "划分",
+                                             "到全"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C33",
+                       "text":  "式中:E为被裁剪掉的像素总数,E=Σk max{0, h(k)−C};Nb为灰度级数(本文Nb=256)。",
+                       "draft_line":  75,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1266,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "像素",
+                                             "剪掉",
+                                             "度级",
+                                             "总数",
+                                             "本文",
+                                             "灰度",
+                                             "素总",
+                                             "级数"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C34",
+                       "text":  "均匀分摊可保证映射函数单调不减。",
+                       "draft_line":  77,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C35",
+                       "text":  "以裁剪后的直方图计算累积分布并归一化,即得该块的映射函数LUTi;像素的输出值由相邻4块映射函数按距离进行双线性插值得到,从而消除块与块之间的亮度跳变。",
+                       "draft_line":  79,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C36",
+                       "text":  "裁剪阈值C决定局部增强的强度:C越小,直方图被削得越平,局部对比度提升越弱但噪声放大越少;C越大,增强越强,却也越容易产生过增强。",
+                       "draft_line":  81,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C37",
+                       "text":  "实际实现中C常写成C0·Ni的形式,Ni为块内像素数,C0在全图范围内取固定值(文献中多在0.01量级)。",
+                       "draft_line":  83,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0367,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "c0",
+                                             "像素",
+                                             "全图",
+                                             "内像",
+                                             "内取",
+                                             "写成",
+                                             "取固",
+                                             "围内"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C38",
+                       "text":  "这种“一刀切”的处理忽略了块内内容的差异:在平坦块(天空、墙面、皮肤),任何局部拉伸都会把噪声放大为可见颗粒;在纹理块(衣物褶皱、叶脉、文字边缘),却需要更强的拉伸才能显现细节。",
+                       "draft_line":  85,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C39",
+                       "text":  "已有改进工作通过引入双边滤波分解、局部对比度指标或幂律预校正来调节阈值[6-7],但多数方案附加了额外的分解步骤或需要按场景重新调参。",
+                       "draft_line":  87,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C40",
+                       "text":  "将问题分解为前后衔接的两步:先做与内容无关的全局亮度归一,把图像的平均灰度拉回中间灰,使各块直方图落在适合局部拉伸的有效区间,避免暗区映射退化;再做与内容相关的局部增强,由块内标准差确定各块的裁剪阈值,使平坦区与纹理区获得不同的增强强度。",
+                       "draft_line":  89,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C41",
+                       "text":  "与直接在原图上执行CLAHE相比,该策略既保留了局部方法的细节优势,又借全局校正弥补了其不改变整体亮度的缺陷。",
+                       "draft_line":  91,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0251,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "上执",
+                                             "亮度",
+                                             "优势",
+                                             "体亮",
+                                             "保留",
+                                             "借全",
+                                             "全局",
+                                             "原图"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C42",
+                       "text":  "首先由输入图像的灰度均值确定伽马指数,完成全局亮度校正;随后对校正结果做8×8分块,逐块统计直方图与灰度标准差,按式(4)计算各自的裁剪阈值,完成裁剪、超额均摊与累积分布计算,得到各块映射表;最后对相邻块的映射表进行双线性插值,输出增强图像。",
+                       "draft_line":  93,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C43",
+                       "text":  "幂律(伽马)变换s=255·(f/255)γ是低照度图像亮度校正的常用手段,其效果完全取决于γ的取值:γ\u003c1时整体提亮,γ\u003e1时整体压暗。",
+                       "draft_line":  95,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0311,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+                                             "亮度",
+                                             "伽马",
+                                             "低照",
+                                             "体压",
+                                             "体提",
+                                             "像亮",
+                                             "全取",
+                                             "压暗"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C44",
+                       "text":  "为使校正结果与图像自身的亮度水平相适应,以“把平均灰度映射到中间灰”为目标解析求解γ。",
+                       "draft_line":  97,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C45",
+                       "text":  "设输入图像的平均灰度为μ,目标灰度为λ·255(本文取λ=0.5),由λ·255=255·(μ/255)γ可得",
+                       "draft_line":  99,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.1113,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "入图",
+                                             "可得",
+                                             "图像",
+                                             "均灰",
+                                             "平均",
+                                             "文取",
+                                             "本文",
+                                             "标灰"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C46",
+                       "text":  "当μ\u003c127时γ\u003c1,实现提亮,且输入越暗γ越小、提亮幅度越大。",
+                       "draft_line":  101,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.059,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "且输",
+                                             "亮幅",
+                                             "入越",
+                                             "实现",
+                                             "幅度",
+                                             "度越",
+                                             "提亮",
+                                             "现提"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C47",
+                       "text":  "为避免极端图像导致γ过大或过小,将其限制在[0.35, 2.2]。",
+                       "draft_line":  103,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0848,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "0.35",
+                                             "像导",
+                                             "免极",
+                                             "图像",
+                                             "导致",
+                                             "极端",
+                                             "端图",
+                                             "避免"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C48",
+                       "text":  "该步骤等价于一条过原点的幂函数曲线,不改变图像的空间结构,实现时预先构造256项查找表,复杂度为O(N)。",
+                       "draft_line":  105,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0264,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "一条",
+                                             "先构",
+                                             "函数",
+                                             "原点",
+                                             "变图",
+                                             "图像",
+                                             "复杂",
+                                             "实现"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C49",
+                       "text":  "本文3幅测试图像的均值分别为57.9、42.2和87.2,对应的γ分别为0.468、0.385和0.646,可见γ随输入亮度自动变化,无需按图像逐一设定。",
+                       "draft_line":  107,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0307,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "0.468",
+                                             "0.646",
+                                             "42.2",
+                                             "57.9",
+                                             "87.2",
+                                             "一设",
+                                             "亮度",
+                                             "值分"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C50",
+                       "text":  "将校正后的图像划分为8×8个子块,记第i块(i=1, 2, ..., 64)的灰度标准差为σi,全部子块标准差的最大值为σmax,则该块的裁剪阈值取为",
+                       "draft_line":  109,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0299,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+                                             "值取",
+                                             "像划",
+                                             "全部",
+                                             "准差",
+                                             "划分",
+                                             "则该",
+                                             "剪阈",
+                                             "图像"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C51",
+                       "text":  "式中:C0为基准裁剪系数;α为纹理调节强度,本文取α=1.0。",
+                       "draft_line":  111,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0603,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "c0",
+                                             "准裁",
+                                             "剪系",
+                                             "基准",
+                                             "强度",
+                                             "文取",
+                                             "本文",
+                                             "理调"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C52",
+                       "text":  "式(4)的物理含义是:纹理丰富的块σi接近σmax,裁剪阈值放宽至接近2C0,允许更强的局部拉伸以显现细节;平坦块σi接近0,阈值收紧至接近C0,抑制噪声放大。",
+                       "draft_line":  113,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0181,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "c0",
+                                             "丰富",
+                                             "值收",
+                                             "值放",
+                                             "允许",
+                                             "制噪",
+                                             "剪阈",
+                                             "含义"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C53",
+                       "text":  "对阈值作[0.5C0, 1.6C0]的截断,可避免个别含强边缘的离群块引起过增强。",
+                       "draft_line":  115,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0401,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "1.6",
+                                             "c0",
+                                             "值作",
+                                             "别含",
+                                             "可避",
+                                             "含强",
+                                             "块引",
+                                             "增强"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C54",
+                       "text":  "裁剪后的直方图按式(2)完成超额均摊,再计算累积分布并归一化,即得该块映射函数LUTi。",
+                       "draft_line":  117,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C55",
+                       "text":  "对像素(x, y),以其在块网格中的连续坐标为权重,对相邻4块映射结果加权求和:wpq=wy·wx(p, q∈{0, 1},wy、wx分别为行、列方向的小数部分),当像素位于块中心时权重退化为1,位于块边界时由两侧各承担一半。",
+                       "draft_line":  119,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C56",
+                       "text":  "双线性插值使映射函数在空间上连续变化,避免了分块处理固有的块状伪影。",
+                       "draft_line":  121,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C57",
+                       "text":  "所提方法的执行步骤如下,其中块数、基准裁剪系数与纹理调节强度均为一次性设定的常量,其余步骤全部由图像自身的统计量驱动:",
+                       "draft_line":  123,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C58",
+                       "text":  "分块统计与映射表构造的复杂度为O(N+T·Nb),逐像素插值为O(N),总复杂度O(N),与像素数呈线性关系,且各子块之间相互独立、可并行处理。",
+                       "draft_line":  125,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C59",
+                       "text":  "在512×512图像上实测单帧平均耗时为11.8 ms,其中全局伽马校正约1 ms、分块映射与插值约10 ms;对比方法HE与固定阈值CLAHE的耗时分别为1.4 ms与8.5 ms,所提方法因增加一次全局幂律校正而略慢,但仍满足视频帧率要求。",
+                       "draft_line":  127,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0168,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "1.4",
+                                             "8.5",
+                                             "一次",
+                                             "上实",
+                                             "仍满",
+                                             "伽马",
+                                             "但仍",
+                                             "值约"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C60",
+                       "text":  "测试图像取自scikit-image标准图像库中的3幅灰度图:camera(512×512,自然场景,含天空、人物与金属三脚架)、coins(303×384,多目标近景)、page(191×384,文档文本)。",
+                       "draft_line":  129,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0857,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "三脚",
+                                             "人物",
+                                             "像取",
+                                             "像库",
+                                             "准图",
+                                             "取自",
+                                             "含天",
+                                             "图像"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C61",
+                       "text":  "由于缺少同一场景的真实低照度与正常照度图像对,采用可复现的人工退化方式构造输入:以正常图像为参考,先做指数为1.35的幂律衰减,再乘以空间非均匀的照度场——该照度场由幅值0.62、标准差为0.55倍图像长边的高斯光斑与0.16的基底叠加而成,用以模拟单侧光源形成的亮斑与暗角,最后叠加标准差为2.5个灰度级的高斯噪声。",
+                       "draft_line":  131,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0115,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "0.55",
+                                             "0.62",
+                                             "1.35",
+                                             "2.5",
+                                             "一场",
+                                             "亮斑",
+                                             "人工",
+                                             "低照"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C62",
+                       "text":  "退化后3幅图像的平均灰度分别为57.9、42.2和87.2,暗区(灰度小于40)像素占比分别为35.5%、53.9%和11.3%。",
+                       "draft_line":  133,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0312,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "11.3%",
+                                             "35.5%",
+                                             "42.2",
+                                             "53.9%",
+                                             "57.9",
+                                             "87.2",
+                                             "像素",
+                                             "分别"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C63",
+                       "text":  "该设置的优点是参考图像已知,可同时使用全参考指标与无参考指标;不足之处在于难以完全模拟真实传感器的噪声特性,相关讨论见3.4节。",
+                       "draft_line":  135,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0237,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+                                             "优点",
+                                             "传感",
+                                             "使用",
+                                             "像已",
+                                             "全参",
+                                             "全模",
+                                             "关讨",
+                                             "参考"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C64",
+                       "text":  "实验参数如下:分块8×8,基准裁剪系数C0=0.006,纹理调节强度α=1.0,阈值截断区间[0.5C0, 1.6C0],伽马目标灰度λ=0.5。",
+                       "draft_line":  137,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0512,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "1.6",
+                                             "c0",
+                                             "伽马",
+                                             "值截",
+                                             "准裁",
+                                             "分块",
+                                             "剪系",
+                                             "区间"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C65",
+                       "text":  "对比方法为全局HE与固定阈值CLAHE,后者同样采用8×8分块并以C0=0.006作为全图统一阈值,以排除分块方式差异带来的干扰。",
+                       "draft_line":  139,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0321,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "c0",
+                                             "一阈",
+                                             "全图",
+                                             "全局",
+                                             "分块",
+                                             "同样",
+                                             "后者",
+                                             "固定"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C66",
+                       "text":  "全部算法以Python 3.13与NumPy、SciPy实现,在单机CPU上运行,指标由同一脚本统一计算。",
+                       "draft_line":  141,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.079,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+                                             "3.13",
+                                             "scipy",
+                                             "一脚",
+                                             "一计",
+                                             "上运",
+                                             "全部",
+                                             "单机",
+                                             "同一"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C67",
+                       "text":  "评价指标包括5项:1)峰值信噪比PSNR,衡量增强结果与参考图像的整体逼近程度,",
+                       "draft_line":  143,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0222,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "价指",
+                                             "体逼",
+                                             "信噪",
+                                             "值信",
+                                             "包括",
+                                             "参考",
+                                             "噪比",
+                                             "图像"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C68",
+                       "text":  "式中MSE为均方误差;2)结构相似度SSIM,从亮度、对比度与结构三方面度量两幅图像的相似性[9],取值越接近1表示保真度越高;3)信息熵H,反映图像所携带的平均信息量,",
+                       "draft_line":  145,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0288,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "三方",
+                                             "两幅",
+                                             "亮度",
+                                             "似度",
+                                             "似性",
+                                             "保真",
+                                             "信息",
+                                             "值越"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C69",
+                       "text":  "式中pi为第i级灰度出现的概率;4)平均梯度G,反映边缘与细节的强度,",
+                       "draft_line":  147,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C70",
+                       "text":  "式中Δx f、Δy f分别为水平与垂直方向的相邻差分,分母中的系数2用于对两个方向取平均,G越大表明图像越“锐”;5)暗区平均灰度,以输入图像中灰度小于40的像素为掩膜,统计增强结果在该掩膜内的平均灰度,用以客观描述暗区可见性的改善程度。",
+                       "draft_line":  149,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0155,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "像素",
+                                             "像越",
+                                             "入图",
+                                             "分别",
+                                             "分母",
+                                             "区可",
+                                             "区平",
+                                             "取平"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C71",
+                       "text":  "图2给出camera图像在3种方法下的增强结果。",
+                       "draft_line":  151,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0706,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "图像",
+                                             "增强",
+                                             "强结",
+                                             "方法",
+                                             "法下",
+                                             "种方",
+                                             "结果",
+                                             "给出"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C72",
+                       "text":  "输入图像(图2(a))整体偏暗,左上角存在明显的亮斑与暗角,人物面部与三脚架结构几乎不可分辨。",
+                       "draft_line":  153,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C73",
+                       "text":  "全局HE(图2(b))显著提升了整体亮度,但天空与云层出现过曝,层次被抹平,人物大衣的暗部被拉伸为颗粒状噪声,呈现典型的过增强特征。",
+                       "draft_line":  155,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C74",
+                       "text":  "固定阈值CLAHE(图2(c))在局部细节上优于HE,但由于阈值在全图统一,平坦的大衣区域被过度拉伸,而天空与草地交界处的亮度提升不足,整幅图像仍偏暗,暗区平均灰度仅为25.8。",
+                       "draft_line":  157,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0199,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "25.8",
+                                             "上优",
+                                             "交界",
+                                             "亮度",
+                                             "仍偏",
+                                             "偏暗",
+                                             "像仍",
+                                             "全图"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C75",
+                       "text":  "所提方法(图2(d))先由伽马校正把暗区整体抬升,再以纹理自适应阈值完成局部增强:大衣的织物纹理与三脚架金属反光清晰可辨,天空保留了一定的层次,未出现明显过曝,暗区平均灰度提升至54.8。",
+                       "draft_line":  159,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C76",
+                       "text":  "图3为coins与page图像的结果。",
+                       "draft_line":  161,
+                       "status":  "partially_supported",
+                       "status_label":  "部分相关，需核对",
+                       "summary":  "找到相关证据，但仍有重要关键词缺失或表述不完全一致，建议人工核对上下文。",
+                       "topic_coverage":  0.4238,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "图像",
+                                             "结果"
+                                         ],
+                       "evidence":  [
+                                        {
+                                            "source":  "scikit_image_data_api.html",
+                                            "page":  null,
+                                            "segment":  4,
+                                            "quote":  "…escence microscopy image of cells. checkerboard Checkerboard image. chelsea Chelsea the cat. clock Motion blurred clock. coffee Coffee cup. coins Greek coins from Pompeii. colorwheel Color Wheel. download_all Download all datasets for use with scikit-image offline. eagle A golden eagle. file_hash Calculate the hash of a given file. grass Grass. gravel Gravel horse Black and white silhouette of a horse. hubble_deep_fi…",
+                                            "topic_coverage":  0.4238,
+                                            "matched_terms":  [
+                                                                  "coin",
+                                                                  "page"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "图像",
+                                                                  "结果"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        },
+                                        {
+                                            "source":  "scikit_image_data_api.html",
+                                            "page":  null,
+                                            "segment":  224,
+                                            "quote":  "…ical flow On this page astronaut() binary_blobs() brain() brick() camera() cat() cell() cells3d() checkerboard() chelsea() clock() coffee() coins() colorwheel() download_all() eagle() file_hash() grass() gravel() horse() hubble_deep_field() human_mitosis() immunohistochemistry() kidney() lbp_frontal_face_cascade_filename() lfw_subset() lily() logo() microaneurysms() moon() nickel_solidification() page() palisades_of_…",
+                                            "topic_coverage":  0.4238,
+                                            "matched_terms":  [
+                                                                  "coin",
+                                                                  "page"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "图像",
+                                                                  "结果"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        },
+                                        {
+                                            "source":  "scikit_image_data_api.html",
+                                            "page":  null,
+                                            "segment":  74,
+                                            "quote":  "…zed Cut Normalized Cut Region Boundary based Region adjacency graphs (RAGs) Region Boundary based Region adjacency graphs (RAGs) Drawing Region Adjacency Graphs (RAGs) Drawing Region Adjacency Graphs (RAGs) Region adjacency graph (RAG) Thresholding Region adjacency graph (RAG) Thresholding Region adjacency graph (RAG) Merging Region adjacency graph (RAG) Merging skimage.data.coins()[source]# Greek coins from Pompeii.",
+                                            "topic_coverage":  0.2119,
+                                            "matched_terms":  [
+                                                                  "coin"
+                                                              ],
+                                            "missing_terms":  [
+                                                                  "图像",
+                                                                  "结果",
+                                                                  "page"
+                                                              ],
+                                            "polarity_difference":  false,
+                                            "antonym_conflicts":  [
+
+                                                                  ],
+                                            "overstated":  false,
+                                            "reasons":  [
+                                                            "以主题词重合为主，未触发规则化反证线索"
+                                                        ]
+                                        }
+                                    ]
+                   },
+                   {
+                       "id":  "C77",
+                       "text":  "coins图像中,硬币表面的浮雕纹样在所提方法下轮廓清晰,背景纸面的颗粒未被放大成块状噪声;page图像为文档文本,增强后文字与纸张背景的对比度明显提高,笔画边缘保持锐利,未出现HE常见的笔画增粗与黏连,说明方法在平坦背景占主导的图像上同样不会引入明显的块状伪影。",
+                       "draft_line":  163,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0225,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "上同",
+                                             "下轮",
+                                             "主导",
+                                             "伪影",
+                                             "保持",
+                                             "像上",
+                                             "入明",
+                                             "出现"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C78",
+                       "text":  "表1给出3幅图像的平均客观指标。",
+                       "draft_line":  165,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C79",
+                       "text":  "与输入相比,3种方法均提升了PSNR与SSIM,说明增强过程恢复了部分被压缩的动态范围。",
+                       "draft_line":  167,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0505,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "入相",
+                                             "动态",
+                                             "压缩",
+                                             "均提",
+                                             "增强",
+                                             "态范",
+                                             "恢复",
+                                             "提升"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C80",
+                       "text":  "所提方法的平均PSNR为18.24 dB,较HE与CLAHE分别提高2.26 dB和4.24 dB;SSIM为0.740,为3种方法中最高;信息熵为7.39 bit,较HE提高0.68 bit;暗区平均灰度由输入的17.5提升至60.0,较HE与CLAHE分别提高15.6和28.0个灰度级。",
+                       "draft_line":  169,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.039,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "0.68",
+                                             "15.6",
+                                             "17.5",
+                                             "18.24",
+                                             "2.26",
+                                             "4.24",
+                                             "60.0",
+                                             "7.39"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C81",
+                       "text":  "平均梯度为17.41,比HE低4.8%,原因在于HE的梯度增益中包含大量由噪声放大贡献的高频成分——从图2(b)可以直观看到,其“细节”中有相当部分是不可恢复的颗粒噪声。",
+                       "draft_line":  171,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  true,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C82",
+                       "text":  "逐幅图像看,camera上的全局HE的PSNR(19.84 dB)与SSIM(0.730)略高于所提方法(18.53 dB、0.690)。",
+                       "draft_line":  173,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0705,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "0.690",
+                                             "0.730",
+                                             "18.53",
+                                             "19.84",
+                                             "像看",
+                                             "全局",
+                                             "图像",
+                                             "幅图"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C83",
+                       "text":  "原因是该图像的退化主要由单调的幂律衰减与缓变的照度场构成,全局映射曲线可在平均意义上较好逼近原始色调;但HE的暗区平均灰度仅为47.4,大衣与面部的噪声放大在图2(b)中清晰可见,视觉质量明显劣于所提方法。",
+                       "draft_line":  175,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C84",
+                       "text":  "coins与page上,所提方法的PSNR分别为21.94 dB与14.25 dB,较各自最优的对比方法分别高3.35 dB与1.71 dB,SSIM亦为最高,说明当图像中存在大量纹理与文字边缘时,纹理自适应裁剪的优势更为明显。",
+                       "draft_line":  177,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0404,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "1.71",
+                                             "14.25",
+                                             "21.94",
+                                             "3.35",
+                                             "优势",
+                                             "分别",
+                                             "别高",
+                                             "势更"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C85",
+                       "text":  "参数敏感性方面,在camera图像上固定α=1.0,令C0由0.004增至0.012,所提方法的PSNR由18.89 dB单调降至17.04 dB,SSIM由0.731降至0.559,而信息熵由7.43 bit升至7.62 bit、平均梯度由12.32升至19.71。",
+                       "draft_line":  179,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0514,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "0.559",
+                                             "0.731",
+                                             "12.32",
+                                             "17.04",
+                                             "18.89",
+                                             "19.71",
+                                             "7.43",
+                                             "7.62"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C86",
+                       "text":  "这表明C0实质上控制着“保真”与“细节”之间的权衡:C0越小,映射越接近全局单调曲线,结构保真度越高;C0越大,局部拉伸越强,细节对比度越高,但结构失真与噪声放大随之增加。",
+                       "draft_line":  181,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C87",
+                       "text":  "本文取C0=0.006,是在3幅图像的平均指标与视觉效果之间的折中;若应用对噪声更为敏感,可适当减小C0或降低α。",
+                       "draft_line":  183,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0405,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "c0",
+                                             "减小",
+                                             "可适",
+                                             "噪声",
+                                             "图像",
+                                             "均指",
+                                             "声更",
+                                             "幅图"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C88",
+                       "text":  "方法的局限主要有三:1)实验以人工合成的退化图像为对象,参考图像已知,便于定量评价,但真实低照度图像还存在传感器噪声的非高斯性、彩色通道相关性等问题,直接用于彩色图像时需在亮度通道上处理并做色度保持;2)方法未包含显式的噪声抑制环节,对高感光度图像,纹理块阈值的放宽仍可能放大噪声,后续可将α改为由块内噪声估计驱动的量;3)与深度学习类方法相比,所提方法在极暗区(灰度低于10)的细节恢复能力有限。",
+                       "draft_line":  185,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0054,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "上处",
+                                             "主要",
+                                             "习类",
+                                             "亮度",
+                                             "人工",
+                                             "仍可",
+                                             "传感",
+                                             "估计"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C89",
+                       "text":  "下一步可将本文的全局亮度归一作为预处理,与轻量级网络结合,在保持实时性的前提下改善极暗区域的恢复效果。",
+                       "draft_line":  187,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C90",
+                       "text":  "针对低照度图像“暗区细节被压缩、噪声与过曝并存”的问题,提出一种由自适应伽马校正与纹理自适应裁剪阈值构成的增强方法。",
+                       "draft_line":  189,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C91",
+                       "text":  "伽马指数由灰度均值解析确定,使全局亮度校正无需人工调参;裁剪阈值由块内标准差调节,使平坦区与纹理区获得不同程度的局部拉伸;双线性插值融合消除了块状效应。",
+                       "draft_line":  191,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  true,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C92",
+                       "text":  "在3幅标准图像上的实验表明,所提方法的平均PSNR为18.24 dB、SSIM为0.740、信息熵为7.39 bit,均优于全局HE与固定阈值CLAHE,暗区平均灰度提升至60.0;平均梯度略低于HE,但HE的梯度增益主要来自噪声。",
+                       "draft_line":  193,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0272,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "18.24",
+                                             "60.0",
+                                             "7.39",
+                                             "主要",
+                                             "信息",
+                                             "像上",
+                                             "全局",
+                                             "准图"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C93",
+                       "text":  "方法复杂度为O(N),512×512图像单帧耗时约11.8 ms,具备实时处理的潜力。",
+                       "draft_line":  195,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0507,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+                                             "像单",
+                                             "具备",
+                                             "单帧",
+                                             "图像",
+                                             "处理",
+                                             "备实",
+                                             "复杂",
+                                             "实时"
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   },
+                   {
+                       "id":  "C94",
+                       "text":  "后续工作将从两方面展开:一是把裁剪阈值的调节依据由块内标准差扩展为块内噪声估计,使方法对高感光度噪声更稳健;二是将方法扩展到彩色图像的亮度通道,并与轻量级网络结合,以改善极暗区域的细节恢复能力。",
+                       "draft_line":  197,
+                       "status":  "insufficient_evidence",
+                       "status_label":  "证据不足",
+                       "summary":  "没有找到足够相关的证据句；这不等于主张错误，只代表当前文献库无法支持它。",
+                       "topic_coverage":  0.0,
+                       "claim_has_negation":  false,
+                       "claim_has_strong_wording":  false,
+                       "missing_terms":  [
+
+                                         ],
+                       "evidence":  [
+
+                                    ]
+                   }
+               ],
+    "limitations":  [
+                        "本报告是离线关键词与启发式线索基线，不是事实裁决，也不能证明主张为真。",
+                        "中文按字符二元组、英文按词干匹配；同义改写、跨语言主张和需要多句推理的结论容易漏召回。",
+                        "否定词与反义词表是高精度启发式，会受否定范围、转折和上下文影响，必须回原文核对。",
+                        "检索范围仅限提供的本地文件；证据不足不等于主张错误。"
+                    ]
+}
